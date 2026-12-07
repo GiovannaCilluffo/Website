@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% block body %}
+{% set P = site.profile %}
+<section class="hero" aria-labelledby="hero-name">
+  <div class="hero-text">
+    <p class="hero-kicker">{{ m.T(P.affiliation.dept) }}</p>
+    <h1 id="hero-name"><span class="first">{{ P.name.split(' ')[0] }}</span> <span class="last">{{ P.name.split(' ', 1)[1] }}</span></h1>
+    <p class="hero-role">{{ m.T(P.role)|keep_codes }}<br><a href="{{ P.affiliation.url }}">{{ m.T(P.affiliation.name) }}</a></p>
+    <p class="hero-tagline">{{ m.T(P.tagline) }}</p>
+    <ul class="hero-links">
+      {% for l in P.links %}<li><a href="{{ l.url|safe_url }}"{% if l.url.startswith('http') %} rel="noopener"{% endif %}>{{ l.label }}</a></li>{% endfor %}
+    </ul>
+  </div>
+  <nav class="quick" aria-label="{{ t.quick_label }}">
+    {% for s in hero.stations %}<a href="#{{ s.section }}">{{ t['nav_' ~ s.section] }}</a>{% endfor %}
+  </nav>
+  <figure class="hero-map" aria-describedby="hero-caption">
+    <style>{% for s in hero.stations %}.hero-map:has(.station[data-s="{{ s.section }}"]:is(:hover,:focus-visible)) .ring.s-{{ s.section }}{stroke:var(--accent);stroke-opacity:1;stroke-width:2.2}{% endfor %}</style>
+    <svg viewBox="-10 -10 {{ hero.w + 20 }} {{ hero.h + 40 }}" role="group" aria-label="{{ t.hero_hint }}">
+      <g class="graticule" aria-hidden="true">
+        {% for x in range(0, hero.w + 1, 120) %}<line x1="{{ x }}" y1="0" x2="{{ x }}" y2="{{ hero.h }}"/>{% endfor %}
+        {% for y in range(0, hero.h + 1, 120) %}<line x1="0" y1="{{ y }}" x2="{{ hero.w }}" y2="{{ y }}"/>{% endfor %}
+      </g>
+      <g class="rings" aria-hidden="true">
+        {% for r in hero.rings %}<path class="ring l{{ r.level }}{% if r.coast %} coast{% endif %}{% if r.section %} s-{{ r.section }}{% endif %}" d="{{ r.d }}" pathLength="1" style="--i:{{ r.level }}"/>{% endfor %}
+      </g>
+      <g class="stations">
+        {% for s in hero.stations %}
+        <a class="station" href="#{{ s.section }}" data-s="{{ s.section }}" style="--i:{{ loop.index0 }}">
+          <circle class="halo" cx="{{ s.x }}" cy="{{ s.y }}" r="18"/>
+          <circle class="dot" cx="{{ s.x }}" cy="{{ s.y }}" r="6.5"/>
+          <text x="{{ s.x - 14 if s.left else s.x + 14 }}" y="{{ s.y + 7 }}"{% if s.left %} text-anchor="end"{% endif %}>{{ t['nav_' ~ s.section] }}</text>
+        </a>
+        {% endfor %}
+      </g>
+      <g class="map-meta" aria-hidden="true">
+        <text x="0" y="{{ hero.h + 26 }}">{{ t.hero_axis }}</text>
+        <text x="{{ hero.w }}" y="{{ hero.h + 26 }}" text-anchor="end">38°07′N · 13°21′E</text>
+      </g>
+    </svg>
+    <figcaption id="hero-caption" class="hero-hint">{{ t.hero_hint }}</figcaption>
+  </figure>
+</section>
+
+<section id="research" class="section research">
+  <h2>{{ t.about_title }}</h2>
+  <div class="research-grid">
+    <div class="bio">
+      <p>{{ m.L(P.bio) }}</p>
+      <ul class="themes">
+        {% for th in P.research_themes %}<li><a href="{{ url_for('publications', lang) }}#theme={{ th.id }}">{{ m.T(th.label) }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <dl class="numbers">
+      <div><dt>{{ t.in_numbers_pubs }}</dt><dd data-count="pubs">{{ counts.pubs }}</dd></div>
+      <div><dt>{{ t.in_numbers_cites }}<sup>*</sup></dt><dd data-count="cites" data-value="{{ counts.cites }}">{{ "{:,}".format(counts.cites).replace(",", "." if lang == "it" else ",") }}</dd></div>
+      {% if counts.projects %}<div><dt>{{ t.in_numbers_projects }}</dt><dd>{{ counts.projects }}</dd></div>{% endif %}
+      {% if counts.courses %}<div><dt>{{ t.in_numbers_courses }}</dt><dd>{{ counts.courses }}</dd></div>{% endif %}
+      <p class="footnote"><sup>*</sup>{{ t.cites_source }}{% if P.scholar %} <a href="{{ P.scholar|safe_url }}" rel="noopener">Google Scholar</a>{% endif %}</p>
+    </dl>
+  </div>
+</section>
+
+{% if site.news %}
+<section id="news" class="section news">
+  <h2>{{ t.news_title }}</h2>
+  <ol class="news-list">
+    {% for n in site.news|sort(attribute='date', reverse=true) %}{% if loop.index <= 5 %}
+    <li><time datetime="{{ n.date }}">{{ t.months[n.date.month - 1][:3] if n.date.month is defined else '' }} {{ n.date.year if n.date.year is defined else n.date }}</time>
+      <p>{% if n.link %}<a href="{{ n.link }}" rel="noopener">{{ m.L(n.text) }}</a>{% else %}{{ m.L(n.text) }}{% endif %}</p></li>
+    {% endif %}{% endfor %}
+  </ol>
+</section>
+{% endif %}
+
+{% include "sections/projects.html" %}
+
+{% include "sections/teaching.html" %}
+
+{% set selected = site.publications|selectattr('selected')|list %}
+{% if site.publications %}
+<section id="publications" class="section publications">
+  <h2>{{ t.pubs_title }}</h2>
+  <ol class="pub-list">{% for p in selected %}{{ m.pub(p) }}{% endfor %}</ol>
+  <p><a class="more" href="{{ url_for('publications', lang) }}">{{ t.pubs_all }} ({{ counts.pubs }}) →</a></p>
+</section>
+{% endif %}
+
+{% include "sections/career.html" %}
+
+{% if site.talks %}
+<section id="talks" class="section talks">
+  <h2>{{ t.talks_title }}</h2>
+  <ul class="talk-list">
+    {% for k in site.talks|selectattr('kind', 'in', ['invited', 'talk', 'poster', 'keynote'])|sort(attribute='date', reverse=true) %}{% if loop.index <= 6 %}{{ m.talk(k) }}{% endif %}{% endfor %}
+  </ul>
+  <p><a class="more" href="{{ url_for('talks', lang) }}">{{ t.talks_all }} →</a></p>
+</section>
+{% endif %}
+
+<section id="contact" class="section contact">
+  <h2>{{ t.contact_title }}</h2>
+  <dl class="contact-list">
+    <div><dt>{{ t.contact_email }}</dt><dd><a href="mailto:{{ P.contact.email }}">{{ P.contact.email }}</a></dd></div>
+    {% if P.contact.phone %}<div><dt>{{ t.contact_phone }}</dt><dd><a href="tel:{{ P.contact.phone|replace(' ', '') }}">{{ P.contact.phone }}</a></dd></div>{% endif %}
+    <div><dt>{{ t.contact_office }}</dt><dd>{{ m.T(P.contact.address) }} <a href="{{ P.contact.map }}" rel="noopener">{{ t.contact_map }}</a></dd></div>
+    {% if P.contact.hours %}<div><dt>{{ t.contact_hours }}</dt><dd>{{ m.T(P.contact.hours) }}</dd></div>{% endif %}
+  </dl>
+</section>
+{% endblock %}

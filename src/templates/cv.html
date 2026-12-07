@@ -1,0 +1,5 @@
+{% extends "page.html" %}
+{% set in_page = true %}
+{% set page_title = "CV" %}
+{% block intro %}{% if site.profile.cv %}<p><a class="chip" href="{{ site.profile.cv|safe_url }}">{{ t.cv_download }}</a></p>{% else %}<p class="muted">{{ t.cv_intro }}</p>{% endif %}{% endblock %}
+{% block content %}{% include "sections/career.html" %}{% endblock %}

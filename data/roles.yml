@@ -1,0 +1,51 @@
+- id: unipa
+  title: {en: "Assistant Professor of Statistics (STAT-01/B)", it: "Ricercatrice in Statistica (STAT-01/B)"}
+  org: {en: "Department of Earth and Marine Sciences (DiSTeM), University of Palermo", it: "Dipartimento di Scienze della Terra e del Mare (DiSTeM), Università di Palermo"}
+  start: 2022
+  kind: position
+- id: cnr
+  title: {en: Researcher, it: Ricercatrice}
+  org: {en: "Institute for Biomedical Research and Innovation (IRIB, formerly IBIM), National Research Council (CNR)", it: "Istituto per la Ricerca e l'Innovazione Biomedica (IRIB, già IBIM), Consiglio Nazionale delle Ricerche (CNR)"}
+  place: Palermo
+  start: 2015
+  end: 2021
+  kind: position
+  description:
+    en: Environmental epidemiology and statistical methods for paediatric respiratory and allergic diseases.
+    it: Epidemiologia ambientale e metodi statistici per le malattie respiratorie e allergiche dell'età pediatrica.
+- id: karolinska
+  title: Visiting researcher
+  org: {en: "Institute of Environmental Medicine (IMM), Karolinska Institutet", it: "Institute of Environmental Medicine (IMM), Karolinska Institutet"}
+  place: {en: Stockholm, it: Stoccolma}
+  start: 2016
+  end: 2016
+  kind: visiting
+- id: cste
+  title: {en: "Member of the Scientific Council, Data Observatory", it: "Componente del Consiglio scientifico, Osservatorio Dati"}
+  org: {en: "University Centre for Sustainability and Ecological Transition (CSTE), University of Palermo", it: "Centro di Sostenibilità e Transizione Ecologica di Ateneo (CSTE), Università di Palermo"}
+  start: 2025
+  end: 2028
+  kind: service
+- id: master-ml
+  title: {en: "Second-level Master's in Machine Learning and Big Data", it: "Master di II livello in Machine Learning e Big Data"}
+  org: {en: University of Padua, it: Università di Padova}
+  start: 2020
+  kind: education
+- id: phd
+  title: {en: "PhD in Economic, Statistical, Psychological and Social Sciences", it: "Dottorato in Scienze Economiche, Statistiche, Psicologiche e Sociali"}
+  org: {en: University of Palermo, it: Università di Palermo}
+  start: 2018
+  kind: education
+  description:
+    en: "Thesis: induced smoothing in lasso regression."
+    it: "Tesi: induced smoothing nella regressione lasso."
+- id: msc
+  title: {en: MSc in Statistical Science, it: Laurea magistrale in Scienze Statistiche}
+  org: {en: University of Palermo, it: Università di Palermo}
+  start: 2014
+  kind: education
+- id: bsc
+  title: {en: BSc in Statistics, it: Laurea in Statistica}
+  org: {en: University of Palermo, it: Università di Palermo}
+  start: 2012
+  kind: education

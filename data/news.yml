@@ -1,0 +1,31 @@
+- id: scirep-2026
+  date: 2026-11-01
+  text:
+    en: "New paper in Scientific Reports: ecological niche models as tools to support offshore wind farms in marine spatial planning — the Pantelleria case study (WIMBY)."
+    it: "Nuovo articolo su Scientific Reports: i modelli di nicchia ecologica come strumento per l'eolico offshore nella pianificazione dello spazio marittimo — il caso di Pantelleria (WIMBY)."
+  link: https://doi.org/10.1038/s41598-026-66186-w
+- id: envpol-2026
+  date: 2026-10-01
+  text:
+    en: "Hazardous seascapes for marine turtles in the Mediterranean Sea — new paper in Environmental Pollution."
+    it: "Hazardous seascapes for marine turtles in the Mediterranean Sea — nuovo articolo su Environmental Pollution."
+  link: https://doi.org/10.1016/j.envpol.2026.127681
+- id: mpb-2026
+  date: 2026-06-01
+  text:
+    en: "Marine life under plastic threat: a systematic review of systematic reviews, in Marine Pollution Bulletin."
+    it: "Marine life under plastic threat: una revisione sistematica delle revisioni sistematiche, su Marine Pollution Bulletin."
+  link: https://doi.org/10.1016/j.marpolbul.2026.119242
+- id: aireview-2026
+  date: 2026-03-01
+  text:
+    en: "Machine learning approaches for asthma exacerbation predictions: our systematic review is out in Artificial Intelligence Review (BREATHE project)."
+    it: "Machine learning per la previsione delle esacerbazioni asmatiche: la nostra revisione sistematica è uscita su Artificial Intelligence Review (progetto BREATHE)."
+  link: https://doi.org/10.1007/s10462-026-11536-3
+- id: cste-2025
+  date: 2025-09-01
+  text:
+    en: "Appointed to the Scientific Council (Data Observatory) of the University of Palermo's Centre for Sustainability and Ecological Transition, 2025–2028."
+    it: "Nominata nel Consiglio scientifico (Osservatorio Dati) del Centro di Sostenibilità e Transizione Ecologica di Ateneo, 2025–2028."
+  link: https://www.unipa.it/strutture/centro-sostenibilita/il-centro/consiglio-scientifico/
+  draft: true

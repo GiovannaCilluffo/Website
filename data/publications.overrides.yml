@@ -1,0 +1,34 @@
+# Correzioni manuali all'elenco automatico (chiave = DOI in minuscolo, oppure id "oa-..." per voci senza DOI)
+# hide:      voci da non mostrare
+# selected:  voci in evidenza nella home (5-7)
+# themes:    temi assegnati a mano (sostituiscono quelli suggeriti)
+# links:     link extra (codice, pacchetto, slide)
+# extra:     pubblicazioni mancanti su OpenAlex/ORCID
+hide: []
+selected:
+  - 10.1038/s41598-026-66186-w
+  - 10.1007/s10462-026-11536-3
+  - 10.1016/j.marpolbul.2026.119242
+  - 10.1007/s10651-024-00610-0
+  - 10.1177/0962280220941159
+  - 10.1177/0962280219842890
+  - 10.1186/s12940-018-0430-x
+themes:
+  10.1038/s41598-026-66186-w: [learning, marine]
+  10.1109/aixb65684.2025.00033: [learning, marine]
+  10.1007/978-3-031-96303-2_73: [learning, marine]
+  10.1016/j.jvolgeores.2025.108325: [earth]
+  10.1016/j.apr.2025.102431: [earth]
+  10.1177/0962280219842890: [learning]
+  10.1177/0962280220941159: [learning]
+  10.1177/1471082x231181734: [learning]
+  oa-the-induced-smoothed-lasso: [learning]
+links:
+  10.1177/0962280219842890:
+    - {label: islasso, url: "https://CRAN.R-project.org/package=islasso"}
+extra: []
+# Voci da escludere (espressioni sul titolo): lavori di omonimi, risposte ai revisori, errata
+exclude_titles:
+  - "nitrati come inibitori di corrosione"
+  - "^Author response for"
+  - "^Erratum$"

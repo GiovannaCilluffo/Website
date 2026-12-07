@@ -1,0 +1,17 @@
+- id: asvis-2025
+  date: 2025-05-15
+  title: {en: "Vulnerability of marine species to offshore wind farms: the WIMBY project in Pantelleria", it: "Vulnerabilità di specie marine agli impianti eolici offshore: il progetto WIMBY a Pantelleria"}
+  event: {en: "Sustainable Development Festival (ASviS) — CSTE, University of Palermo", it: "Festival dello Sviluppo Sostenibile (ASviS) — CSTE, Università di Palermo"}
+  place: Palermo
+  kind: talk
+  files:
+    - {label: {en: Slides (PDF), it: Slide (PDF)}, url: "https://www.unipa.it/strutture/centro-sostenibilita/.content/documenti/new_CSTE_doc/2025_doc/slide_Asvis2025/Cilluffo.pdf"}
+- id: sis-2025
+  date: 2025-06-16
+  title: "Assessing habitat suitability and vulnerability for marine species in offshore wind farm planning: a case study of Pantelleria Island"
+  authors: Giovanna Cilluffo, Gianluca Sottile, Laura Ciriminna, Geraldina Signa, Agostino Tomasello, Salvatrice Vizzini
+  event: SIS 2025 — Statistics for Innovation
+  place: Genova
+  kind: talk
+  link: https://doi.org/10.1007/978-3-031-96303-2_73
+  draft: true

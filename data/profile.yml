@@ -1,0 +1,147 @@
+name: Giovanna Cilluffo
+surname: Cilluffo
+orcid: 0000-0003-4305-3981
+scholar: https://scholar.google.com/citations?user=yB4NC2AAAAAJ
+research_themes:
+- id: learning
+  label:
+    en: Statistical and machine learning
+    it: Apprendimento statistico e machine learning
+  openalex_keywords:
+  - machine learning
+  - artificial intelligence
+  - lasso
+  - smoothed
+  - quantile
+  - random forest
+  - latent class
+  - cluster
+  - classifier
+  - roc analysis
+  - mediation
+  - path analysis
+  - mimic
+  - nomogram
+  - statistical methods
+  - repeatability
+  - niche model
+  - statistical methods and inference
+- id: marine
+  label:
+    en: Marine ecology and biodiversity
+    it: Ecologia marina e biodiversità
+  openalex_keywords:
+  - marine
+  - 'sea\b'
+  - posidonia
+  - seagrass
+  - fish
+  - crab
+  - turtle
+  - lagoon
+  - isotope
+  - aquaculture
+  - benthic
+  - 'vents?\b'
+  - 'ocean\b'
+  - plastic
+  - offshore
+  - coastal
+  - mediterranean
+- id: env-health
+  label:
+    en: Environment and respiratory health
+    it: Ambiente e salute respiratoria
+  openalex_keywords:
+  - asthma
+  - rhinitis
+  - greenness
+  - greenspace
+  - air pollution
+  - allerg
+  - lung
+  - respiratory
+  - sleep apnea
+  - bronchiolitis
+  - spirometry
+  - smoking
+  - exposome
+  - exposure
+  - climate
+  - aromatic hydrocarbons
+- id: earth
+  label:
+    en: Earth and atmosphere
+    it: Terra e atmosfera
+  openalex_keywords:
+  - volcan
+  - stromboli
+  - atmospheric
+  - deposition
+  - seismic
+- id: clinical
+  label:
+    en: Clinical and biomedical studies
+    it: Studi clinici e biomedici
+  openalex_keywords:
+  - parkinson
+  - alzheimer
+  - cognitive
+  - neurolog
+  - reflexes
+  - rigidity
+  - gastrointestinal
+  - stromal
+  - proteomic
+  - extracellular vesicle
+  - growth hormone
+  - pharmacogen
+  - eosinophilic
+  - diaphragmatic
+  - trial
+role:
+  en: Assistant Professor of Statistics (STAT-01/B)
+  it: Ricercatrice in Statistica (STAT-01/B)
+affiliation:
+  name:
+    en: University of Palermo
+    it: Università degli Studi di Palermo
+  dept:
+    en: Department of Earth and Marine Sciences (DiSTeM)
+    it: Dipartimento di Scienze della Terra e del Mare (DiSTeM)
+  url: https://www.unipa.it/dipartimenti/distem/
+tagline:
+  en: I turn environmental and biomedical data into evidence — from children's lungs to Mediterranean seagrass meadows, with statistical and machine-learning models.
+  it: Trasformo dati ambientali e biomedici in evidenze — dai polmoni dei bambini alle praterie di posidonia del Mediterraneo, con modelli statistici e di machine learning.
+bio:
+  en: I am an Assistant Professor of Statistics at the Department of Earth and Marine Sciences (DiSTeM) of the University of Palermo. I graduated in Statistics (2012) and in Statistical Science (2014) in Palermo, earned my PhD in 2018 with a thesis on induced smoothing in lasso regression, and completed a second-level Master's in Machine Learning and Big Data at the University of Padua (2020). From 2015 to 2021 I was a researcher at the Institute for Biomedical Research and Innovation of the National Research Council (CNR) in Palermo, working on how the environment shapes children's respiratory health, and in 2016 I was a visiting researcher at the Institute of Environmental Medicine of the Karolinska Institutet in Stockholm. Today I apply statistical learning to marine ecosystems — species distribution and niche models, offshore wind planning, seagrass, invasive species and plastic pollution — while continuing my work on air pollution, greenness and asthma.
+  it: Sono ricercatrice in Statistica presso il Dipartimento di Scienze della Terra e del Mare (DiSTeM) dell'Università degli Studi di Palermo. Mi sono laureata in Statistica (2012) e in Scienze Statistiche (2014) a Palermo, ho conseguito il dottorato nel 2018 con una tesi sull'induced smoothing nella regressione lasso e un master di secondo livello in Machine Learning e Big Data all'Università di Padova (2020). Dal 2015 al 2021 sono stata ricercatrice all'Istituto per la Ricerca e l'Innovazione Biomedica del CNR di Palermo, dove ho studiato come l'ambiente influenza la salute respiratoria dei bambini; nel 2016 sono stata visiting researcher all'Institute of Environmental Medicine del Karolinska Institutet di Stoccolma. Oggi applico lo statistical learning agli ecosistemi marini — modelli di distribuzione e di nicchia delle specie, pianificazione dell'eolico offshore, praterie di posidonia, specie invasive e inquinamento da plastica — senza abbandonare le ricerche su inquinamento atmosferico, aree verdi e asma.
+links:
+- id: unipa
+  label: UniPa
+  url: https://www.unipa.it/persone/docenti/c/giovanna.cilluffo
+- id: scholar
+  label: Google Scholar
+  url: https://scholar.google.com/citations?user=yB4NC2AAAAAJ&sortby=pubdate
+- id: orcid
+  label: ORCID
+  url: https://orcid.org/0000-0003-4305-3981
+- id: scopus
+  label: Scopus
+  url: https://www.scopus.com/authid/detail.uri?authorId=56998681700
+- id: wos
+  label: Web of Science
+  url: https://www.webofscience.com/wos/author/record/AAC-6724-2019
+- id: researchgate
+  label: ResearchGate
+  url: https://www.researchgate.net/profile/Giovanna-Cilluffo
+contact:
+  email: giovanna.cilluffo@unipa.it
+  phone: "+39 091 238 62411"
+  address:
+    en: DiSTeM, Via Archirafi 18, 90123 Palermo, Italy
+    it: DiSTeM, Via Archirafi 18, 90123 Palermo
+  map: https://www.openstreetmap.org/search?query=Via%20Archirafi%2018%20Palermo
+  hours:
+    en: Tuesday and Thursday, 9:00–11:00 (book through the UniPa student portal)
+    it: Martedì e giovedì, 9:00–11:00 (prenotazione dal portale studenti UniPa)

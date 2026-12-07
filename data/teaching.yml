@@ -1,0 +1,28 @@
+- id: stat-eco
+  title: {en: "Statistics applied to ecological systems", it: "Statistica applicata ai sistemi ecologici"}
+  programme: {en: "MSc in Marine Biology (LM-6)", it: "Laurea magistrale in Biologia Marina (LM-6)"}
+  level: MSc
+  language: IT
+  years: 2022/23 –
+  current: true
+- id: gis-lab
+  title: {en: "GIS laboratory", it: "Laboratorio GIS"}
+  programme: {en: "MSc in Marine Biology (LM-6)", it: "Laurea magistrale in Biologia Marina (LM-6)"}
+  level: MSc
+  language: IT
+  years: 2025/26
+  current: true
+- id: stat-research
+  title: {en: "Statistics applied to scientific research", it: "Statistica applicata alla ricerca scientifica"}
+  programme: {en: "MSc programme in class LM-60 (Nature sciences)", it: "Laurea magistrale della classe LM-60 (Scienze della natura)"}
+  level: MSc
+  language: IT
+  years: 2025/26
+  current: true
+- id: phd-r
+  title: "Applied statistics laboratory in R"
+  programme: {en: "Earth and Marine Sciences", it: "Scienze della Terra e del Mare"}
+  level: PhD
+  language: EN
+  years: 2025/26
+  current: true

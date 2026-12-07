@@ -1,0 +1,82 @@
+- id: wimby
+  title: WIMBY — Wind In My BackYard
+  kind: funded
+  funder: Horizon Europe
+  code: GA 101083460
+  role: {en: "Research team, University of Palermo unit (DiSTeM)", it: "Gruppo di ricerca, unità dell'Università di Palermo (DiSTeM)"}
+  period: 2023 – 2025
+  summary:
+    en: Holistic modelling tools for the social and environmental sustainability of large wind farms in the EU. With Pantelleria as the Italian pilot site, I build ecological niche models that map where marine species are most vulnerable to offshore wind development.
+    it: Strumenti di modellazione olistica per la sostenibilità sociale e ambientale dei grandi parchi eolici nell'UE. Con Pantelleria come sito pilota italiano, sviluppo modelli di nicchia ecologica che mappano le aree in cui le specie marine sono più vulnerabili all'eolico offshore.
+  links:
+    - {label: {en: Paper in Scientific Reports, it: Articolo su Scientific Reports}, url: "https://doi.org/10.1038/s41598-026-66186-w"}
+    - {label: {en: "Talk slides (ASviS 2025, IT)", it: "Slide dell'intervento (ASviS 2025)"}, url: "https://www.unipa.it/strutture/centro-sostenibilita/.content/documenti/new_CSTE_doc/2025_doc/slide_Asvis2025/Cilluffo.pdf"}
+  featured: true
+- id: breathe
+  title: BREATHE — Big data, IoT and AI for air pollution and asthma exacerbations
+  kind: funded
+  funder: PRIN 2022 — MUR
+  code: 2022EC49YC
+  role: {en: "Participant (PI: Dr M. Vettoretti, University of Padova)", it: "Partecipante (PI: Dr.ssa M. Vettoretti, Università di Padova)"}
+  period: 2023 – 2025
+  summary:
+    en: Machine learning to anticipate asthma attacks from environmental and personal data. I led the systematic review of machine-learning approaches for predicting asthma exacerbations (Artificial Intelligence Review, 2026).
+    it: Machine learning per anticipare le crisi d'asma a partire da dati ambientali e personali. Ho guidato la revisione sistematica sugli approcci di machine learning per la previsione delle esacerbazioni asmatiche (Artificial Intelligence Review, 2026).
+  links:
+    - {label: {en: Systematic review, it: Revisione sistematica}, url: "https://doi.org/10.1007/s10462-026-11536-3"}
+  featured: true
+- id: islasso
+  title: islasso — the induced smoothed lasso
+  kind: open-resource
+  role: {en: Co-author of the method and of the R package, it: Co-autrice del metodo e del pacchetto R}
+  period: 2019 –
+  summary:
+    en: The method from my PhD, turned into an R package on CRAN — hypothesis tests and confidence intervals for lasso regression in high-dimensional (generalised) linear models.
+    it: Il metodo del mio dottorato, diventato un pacchetto R su CRAN — test d'ipotesi e intervalli di confidenza per la regressione lasso in modelli lineari (generalizzati) ad alta dimensionalità.
+  links:
+    - {label: CRAN, url: "https://CRAN.R-project.org/package=islasso"}
+    - {label: GitHub, url: "https://github.com/gianluca-sottile/islasso"}
+    - {label: {en: Paper (SMMR 2019), it: Articolo (SMMR 2019)}, url: "https://doi.org/10.1177/0962280219842890"}
+  featured: true
+- id: climactions
+  title: CLIMACTIONS — Urban interventions for climate change adaptation and health
+  kind: research
+  funder: CCM 2019 — Ministry of Health
+  role: {en: Palermo school case study (CNR), it: Caso di studio sulle scuole di Palermo (CNR)}
+  period: 2020 – 2025
+  summary:
+    en: Effects of a green-area maintenance intervention next to a primary school in Palermo on children's respiratory and allergic health.
+    it: Effetti di un intervento di manutenzione dell'area verde adiacente a una scuola primaria di Palermo sulla salute respiratoria e allergica dei bambini.
+  links:
+    - {label: Epidemiologia & Prevenzione (2025), url: "https://doi.org/10.19191/EP25.2-3.S1.058"}
+  draft: true
+- id: pcto-coastal
+  title: {en: "Studying coastal marine ecosystems: from theory to practice", it: "Lo studio degli ecosistemi marini costieri: dalla teoria alla pratica"}
+  kind: outreach
+  role: {en: Lecturer, it: Docente}
+  period: 2023/24
+  summary:
+    en: Orientation course (PCTO) for secondary-school students at DiSTeM, within the PNRR orientation programme.
+    it: Percorso di orientamento (PCTO) al DiSTeM per studenti delle scuole superiori, nell'ambito dell'orientamento PNRR.
+  links:
+    - {label: {en: "Programme (PDF, IT)", it: "Programma (PDF)"}, url: "https://www.unipa.it/strutture/orientamento/.content/PNRR_Orientamento/2023_2024/Dipartimenti/Scienze/DISTEM/NaturaAmbiente/Lo-studio-degli-ecosistemi-marini-costieri-dalla-teoria-alla-pratica.pdf"}
+- id: sharper
+  title: SHARPER — European Researchers' Night
+  kind: outreach
+  role: {en: Public engagement, it: Divulgazione}
+  period: Palermo
+  summary:
+    en: Public engagement at the European Researchers' Night in Palermo.
+    it: Divulgazione alla Notte Europea dei Ricercatori a Palermo.
+  links:
+    - {label: SHARPER, url: "https://archivio.sharper-night.it/#events"}
+- id: bluesealand
+  title: Blue Sea Land
+  kind: outreach
+  role: {en: Speaker, it: Relatrice}
+  period: Sicilia
+  summary:
+    en: Conferences and workshops of Blue Sea Land, the expo on the blue economy and marine resources.
+    it: Convegni e workshop di Blue Sea Land, l'expo sull'economia blu e le risorse del mare.
+  links:
+    - {label: Blue Sea Land, url: "https://www.bluesealand.net/convegni-e-workshop/"}
