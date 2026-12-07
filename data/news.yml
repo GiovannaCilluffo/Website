@@ -7,25 +7,33 @@
 - id: envpol-2026
   date: 2026-10-01
   text:
-    en: "Hazardous seascapes for marine turtles in the Mediterranean Sea — new paper in Environmental Pollution."
-    it: "Hazardous seascapes for marine turtles in the Mediterranean Sea — nuovo articolo su Environmental Pollution."
+    en: "Hazardous seascapes for marine turtles in the Mediterranean Sea — new paper in Environmental Pollution (TURTLEBACK project)."
+    it: "Hazardous seascapes for marine turtles in the Mediterranean Sea — nuovo articolo su Environmental Pollution (progetto TURTLEBACK)."
   link: https://doi.org/10.1016/j.envpol.2026.127681
-- id: mpb-2026
-  date: 2026-06-01
-  text:
-    en: "Marine life under plastic threat: a systematic review of systematic reviews, in Marine Pollution Bulletin."
-    it: "Marine life under plastic threat: una revisione sistematica delle revisioni sistematiche, su Marine Pollution Bulletin."
-  link: https://doi.org/10.1016/j.marpolbul.2026.119242
 - id: aireview-2026
   date: 2026-03-01
   text:
     en: "Machine learning approaches for asthma exacerbation predictions: our systematic review is out in Artificial Intelligence Review (BREATHE project)."
     it: "Machine learning per la previsione delle esacerbazioni asmatiche: la nostra revisione sistematica è uscita su Artificial Intelligence Review (progetto BREATHE)."
   link: https://doi.org/10.1007/s10462-026-11536-3
-- id: cste-2025
-  date: 2025-09-01
+- id: breathe-pi
+  date: 2025-12-17
   text:
-    en: "Appointed to the Scientific Council (Data Observatory) of the University of Palermo's Centre for Sustainability and Ecological Transition, 2025–2028."
-    it: "Nominata nel Consiglio scientifico (Osservatorio Dati) del Centro di Sostenibilità e Transizione Ecologica di Ateneo, 2025–2028."
-  link: https://www.unipa.it/strutture/centro-sostenibilita/il-centro/consiglio-scientifico/
-  draft: true
+    en: "I am now Principal Investigator of the PRIN 2022 project BREATHE on air pollution and asthma exacerbations."
+    it: "Sono ora Principal Investigator del progetto PRIN 2022 BREATHE su inquinamento atmosferico ed esacerbazioni asmatiche."
+- id: icsds-2025
+  date: 2025-12-15
+  text:
+    en: "Poster at ICSDS 2025 in Seville on data imbalance in habitat suitability models."
+    it: "Poster a ICSDS 2025 a Siviglia sullo sbilanciamento dei dati nei modelli di idoneità dell'habitat."
+- id: aixb-2025
+  date: 2025-10-01
+  text:
+    en: "Invited talk at AIxB 2025 (Laguna Hills, California): mapping marine biodiversity vulnerability for offshore wind development."
+    it: "Intervento su invito ad AIxB 2025 (Laguna Hills, California): mappare la vulnerabilità della biodiversità marina all'eolico offshore."
+  link: https://doi.org/10.1109/aixb65684.2025.00033
+- id: rtdb-2024
+  date: 2024-12-16
+  text:
+    en: "Started as tenure-track Assistant Professor (RTD-B) at DiSTeM, University of Palermo."
+    it: "Presa di servizio come ricercatrice di tipo B (RTD-B) al DiSTeM dell'Università di Palermo."

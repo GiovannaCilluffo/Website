@@ -1,29 +1,17 @@
 # Da verificare con Giovanna prima della pubblicazione
-Il CV non era allegato: questi punti sono ricostruiti da fonti pubbliche. Le voci segnate **(bozza)** hanno `draft: true` e non compaiono nella build di produzione finché non si toglie il flag.
+Aggiornato il 7/12/2026 con il CV (Allegato D, modello RTD). Le voci con `draft: true` non compaiono nella build di produzione.
 
-## Percorso (`data/roles.yml`)
-1. **Anno di inizio a UniPa:** messo **2022** (dal verbale del CdS in Biologia Marina: titolare di "Statistica applicata ai sistemi ecologici" dall'a.a. 2022/23). Confermare, e indicare se distinguere RTD-A / RTD-B (nelle slide ASviS di maggio 2025 risulta RTD-B).
-2. **Titolo in inglese:** "Assistant Professor of Statistics (STAT-01/B)", come nella bio UniPa.
+## Risolto con il CV
+- Ruoli e date: RTD-A dal 30/12/2021, RTD-B dal 16/12/2024; percorso al CNR 2014–2021; visiting al Karolinska (Biostat Core, con M. Bottai, set–dic 2016).
+- BREATHE: responsabile di unità dal 28/09/2023 e PI dal 17/12/2025.
+- Progetti aggiunti: NBFC, RETURN, TURTLEBACK, MareMag LIFE, TELLUS4CER, RINASCE, SOS, FEAMP oloturie, INSAIL, TETI, EMME, FOOD-CLIC, Marine Hazard, CCM (CLIMACTIONS, RIAS, Ambiente-clima-bambini), CHEEP, NETTUNIT, AIFA, trial GSK, coorti pediatriche (con link ClinicalTrials.gov), consulenze CoNISMa.
+- Didattica con CFU, ore, anni e insegnamenti passati; premi, ASN, incarichi, società scientifiche; 19 interventi da relatrice; terza missione (SHARPER, PCTO, Giornata degli Oceani, Blue Sea Land).
+- Pubblicazioni: tutte le 80 del CV sono presenti, più 5 uscite dopo. Aggiunte a mano (non indicizzate da OpenAlex): 7 articoli su Pneumologia Pediatrica, il capitolo FrancoAngeli 2021, gli atti SDS 2024 e IWSM 2017.
 
-## Progetti (`data/projects.yml`)
-3. **WIMBY** (Horizon Europe, GA 101083460): periodo 2023–2025 e ruolo "gruppo di ricerca, unità UniPa". Confermare date e ruolo.
-4. **BREATHE** (PRIN 2022, 2022EC49YC): inserita come partecipante perché è prima autrice della revisione su *AI Review*; confermare unità e ruolo.
-5. **CLIMACTIONS** (bozza): coautrice del caso di studio di Palermo (*E&P* 2025); va tenuto?
-6. **Possibili progetti non inseriti** (ci sono articoli collegati, ma nessuna fonte sulla sua partecipazione): NBFC — National Biodiversity Future Center (Spoke 1), TURTLEBACK (tartarughe marine), TROPHYC (granchio blu), RETURN (rischi multipli / Stromboli). Indicare quali aggiungere, con ruolo e periodo.
-
-## Didattica (`data/teaching.yml`)
-7. Anni accademici (messo 2025/26 per i corsi senza data), nome esatto del corso di laurea LM-60, CFU/ore, lingua del laboratorio R di dottorato (messo EN). Le descrizioni dei corsi sono vuote: aggiungerle se si vuole.
-
-## Interventi e novità
-8. **SIS 2025, Genova** (bozza): confermare che l'intervento sia stato tenuto da lei.
-9. **Nomina CSTE** (bozza): data della nomina (messo settembre 2025).
-10. Altri congressi, seminari, premi o incarichi (revisioni, commissioni, società scientifiche) da aggiungere.
-
-## Pubblicazioni
-11. OpenAlex le attribuisce alcuni lavori clinici (es. chirurgia dei GIST, neurologia dell'invecchiamento): sono suoi? Ho già escluso un articolo di un'omonima sulla corrosione del calcestruzzo. Per nascondere una voce: DOI in `hide:` in `publications.overrides.yml`.
-12. Le 7 pubblicazioni in evidenza in home sono una mia proposta (`selected:`).
-
-## Testi e materiali
-13. Bio e frase d'apertura (tagline): scritte da me a partire dalla bio UniPa e dalle pubblicazioni recenti.
-14. **CV in PDF:** metterlo in `static/files/` e indicarne il percorso in `cv:` dentro `profile.yml` (la pagina CV mostrerà il pulsante di download).
-15. Dominio definitivo (es. giovannacilluffo.rbind.io, come il tuo) e account GitHub/Netlify su cui pubblicarlo.
+## Ancora da confermare
+1. Periodi di alcuni progetti senza data nel CV (presi dalla pagina progetti di LabioMar o dal programma di finanziamento): SOS, RINASCE, TETI, EMME, FOOD-CLIC, Marine Hazard, RIAS, CHEEP, NETTUNIT.
+2. Luogo della European Biotech Week 2021 (messo "Italia").
+3. Escluso "Nuovi aspetti pratici nella nebulizzazione" (2020): OpenAlex lo attribuisce a Giovanna ma non è nel CV.
+4. CV in PDF per il sito: serve una versione senza dati personali (il .docx contiene data di nascita e cellulare). Metterla in `static/files/` e indicarla in `cv:` dentro `profile.yml`.
+5. Bio e frase d'apertura: riscritte da me sulla base del CV.
+6. Dominio definitivo e account GitHub/Netlify.

@@ -653,6 +653,32 @@
    "links": []
   },
   {
+   "doi": null,
+   "authors": [
+    "Giovanna Cilluffo",
+    "Gianluca Sottile",
+    "Laura Ciriminna",
+    "Geraldina Signa",
+    "Agostino Tomasello",
+    "Salvatrice Vizzini"
+   ],
+   "venue": "Proceedings of the Statistics and Data Science 2024 Conference (ISBN 978-88-5509-645-4)",
+   "url": "",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "learning",
+    "marine"
+   ],
+   "links": [],
+   "id": "extra-sds2024-sensitivity",
+   "title": "Sensitivity mapping as a tool to support siting of offshore wind farms and increase citizens' acceptability",
+   "year": 2024,
+   "type": "proceedings",
+   "selected": false
+  },
+  {
    "id": "10.1177/1471082x231181734",
    "doi": "10.1177/1471082x231181734",
    "title": "Joint modelling of non-crossing additive quantile regression via constrained B-spline varying coefficients",
@@ -1479,6 +1505,28 @@
    "links": []
   },
   {
+   "doi": null,
+   "authors": [
+    "Stefania La Grutta",
+    "Giovanna Cilluffo",
+    "Salvatore Fasola"
+   ],
+   "venue": "Emergenza e qualità della vita nelle città, FrancoAngeli (ISBN 978-88-351-0907-5)",
+   "url": "",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health"
+   ],
+   "links": [],
+   "id": "extra-francoangeli-2021",
+   "title": "Verde urbano e allergie respiratorie nei bambini: cosa sappiamo",
+   "year": 2021,
+   "type": "chapter",
+   "selected": false
+  },
+  {
    "id": "10.1016/j.jaci.2020.07.029",
    "doi": "10.1016/j.jaci.2020.07.029",
    "title": "A model-based approach for assessing bronchodilator responsiveness in children: The conventional cutoff revisited",
@@ -1787,6 +1835,31 @@
    "links": []
   },
   {
+   "doi": null,
+   "authors": [
+    "Giuliana Ferrante",
+    "Salvatore Fasola",
+    "Laura Montalbano",
+    "Giovanna Cilluffo",
+    "Velia Malizia",
+    "Stefania La Grutta"
+   ],
+   "venue": "Pneumologia Pediatrica 20(79)",
+   "url": "https://simri.it/_getFile.php?idFile=1625",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health"
+   ],
+   "links": [],
+   "id": "extra-pp-2020-device",
+   "title": "Ruolo dei nuovi device “intelligenti” nell'educazione ed aderenza del bambino asmatico",
+   "year": 2020,
+   "type": "article",
+   "selected": false
+  },
+  {
    "id": "10.1016/j.waojou.2019.100096",
    "doi": "10.1016/j.waojou.2019.100096",
    "title": "The effect of residential urban greenness on allergic respiratory diseases in youth: A narrative review",
@@ -1872,6 +1945,33 @@
    "links": []
   },
   {
+   "doi": null,
+   "authors": [
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "Laura Montalbano",
+    "Giuliana Ferrante",
+    "Velia Malizia",
+    "Andrea Ranzi",
+    "Chiara Badaloni",
+    "Stefania La Grutta"
+   ],
+   "venue": "Pneumologia Pediatrica 19(76)",
+   "url": "",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health"
+   ],
+   "links": [],
+   "id": "extra-pp-2019-controllo",
+   "title": "Associazione tra controllo dell'asma e fattori di rischio ambientali: uno studio longitudinale su una coorte di pazienti asmatici",
+   "year": 2019,
+   "type": "article",
+   "selected": false
+  },
+  {
    "id": "10.1111/all.14008",
    "doi": "10.1111/all.14008",
    "title": "Human airway epithelial extracellular vesicle miRNA signature is altered upon asthma development",
@@ -1929,6 +2029,31 @@
    ],
    "selected": false,
    "links": []
+  },
+  {
+   "doi": null,
+   "authors": [
+    "Laura Montalbano",
+    "Giovanna Cilluffo",
+    "Velia Malizia",
+    "Salvatore Fasola",
+    "Giuliana Ferrante",
+    "Stefania La Grutta"
+   ],
+   "venue": "Pneumologia Pediatrica 19(74)",
+   "url": "http://hdl.handle.net/10447/365586",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health"
+   ],
+   "links": [],
+   "id": "extra-pp-2019-tecnologie",
+   "title": "Le tecnologie innovative nell'assistenza respiratoria",
+   "year": 2019,
+   "type": "article",
+   "selected": false
   },
   {
    "id": "10.2174/1567205016666190726100744",
@@ -2248,6 +2373,31 @@
    "links": []
   },
   {
+   "doi": null,
+   "authors": [
+    "Salvatore Fasola",
+    "Giovanna Cilluffo",
+    "Laura Montalbano",
+    "Giuliana Ferrante",
+    "Velia Malizia",
+    "Stefania La Grutta"
+   ],
+   "venue": "Pneumologia Pediatrica 18(72)",
+   "url": "",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health"
+   ],
+   "links": [],
+   "id": "extra-pp-2018-genitori",
+   "title": "Conoscenze e pratiche dei genitori di bambini asmatici: effetto sul numero di attacchi e di accessi in pronto soccorso",
+   "year": 2018,
+   "type": "article",
+   "selected": false
+  },
+  {
    "id": "10.1016/j.rmed.2018.02.019",
    "doi": "10.1016/j.rmed.2018.02.019",
    "title": "Direct and indirect effects of Growth Hormone Deficiency (GHD) on lung function in children: A mediation analysis",
@@ -2298,6 +2448,31 @@
    "themes": [],
    "selected": false,
    "links": []
+  },
+  {
+   "doi": null,
+   "authors": [
+    "Stefania La Grutta",
+    "Giuliana Ferrante",
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "Laura Montalbano",
+    "Velia Malizia"
+   ],
+   "venue": "Pneumologia Pediatrica 18(72)",
+   "url": "http://hdl.handle.net/10447/341455",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health"
+   ],
+   "links": [],
+   "id": "extra-pp-2018-inquinamento",
+   "title": "Inquinamento ambientale, fumo e asma grave",
+   "year": 2018,
+   "type": "article",
+   "selected": false
   },
   {
    "id": "10.1159/000481093",
@@ -2380,6 +2555,29 @@
    "links": []
   },
   {
+   "doi": null,
+   "authors": [
+    "Giovanna Cilluffo",
+    "Gianluca Sottile",
+    "Stefania La Grutta",
+    "Vito M. R. Muggeo"
+   ],
+   "venue": "Proceedings of the 32nd International Workshop on Statistical Modelling, Groningen",
+   "url": "https://iwsm2017.webhosting.rug.nl/IWSM2017V1.pdf",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "learning"
+   ],
+   "links": [],
+   "id": "extra-iwsm2017",
+   "title": "Score inference in LASSO regression",
+   "year": 2017,
+   "type": "proceedings",
+   "selected": false
+  },
+  {
    "id": "10.1111/pai.12571",
    "doi": "10.1111/pai.12571",
    "title": "Development of a nomogram to estimate the quality of life in asthmatic children using the Childhood Asthma Control Test",
@@ -2407,6 +2605,32 @@
    ],
    "selected": false,
    "links": []
+  },
+  {
+   "doi": null,
+   "authors": [
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "Laura Montalbano",
+    "Giuliana Ferrante",
+    "Velia Malizia",
+    "Stefania La Grutta"
+   ],
+   "venue": "Pneumologia Pediatrica 16(64)",
+   "url": "",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health",
+    "learning"
+   ],
+   "links": [],
+   "id": "extra-pp-2016-fev1",
+   "title": "Probabilità di transizione per FEV1 e FEV1/FVC in una coorte di bambini asmatici ambulatoriali",
+   "year": 2016,
+   "type": "article",
+   "selected": false
   },
   {
    "id": "10.1111/pai.12667",
@@ -2482,6 +2706,31 @@
    ],
    "selected": false,
    "links": []
+  },
+  {
+   "doi": null,
+   "authors": [
+    "Laura Montalbano",
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "Giuliana Ferrante",
+    "Velia Malizia",
+    "Stefania La Grutta"
+   ],
+   "venue": "Pneumologia Pediatrica 15(60)",
+   "url": "",
+   "oa_url": null,
+   "citations": null,
+   "topic": "",
+   "themes": [
+    "env-health"
+   ],
+   "links": [],
+   "id": "extra-pp-2015-ic",
+   "title": "Indicatore Composto (IC) per la valutazione multidimensionale baseline dell'impatto dell'asma in pazienti ambulatoriali non trattati: studio pilota",
+   "year": 2015,
+   "type": "article",
+   "selected": false
   }
  ]
 }

@@ -1,51 +1,138 @@
-- id: unipa
-  title: {en: "Assistant Professor of Statistics (STAT-01/B)", it: "Ricercatrice in Statistica (STAT-01/B)"}
+- id: rtdb
+  title: {en: "Assistant Professor of Statistics, tenure track (RTD-B, STAT-01/B)", it: "Ricercatrice a tempo determinato di tipo B in Statistica (STAT-01/B)"}
   org: {en: "Department of Earth and Marine Sciences (DiSTeM), University of Palermo", it: "Dipartimento di Scienze della Terra e del Mare (DiSTeM), Università di Palermo"}
-  start: 2022
+  start: 2024
   kind: position
-- id: cnr
+- id: rtda
+  title: {en: "Assistant Professor of Statistics (RTD-A, SECS-S/02)", it: "Ricercatrice a tempo determinato di tipo A in Statistica (SECS-S/02)"}
+  org: {en: "Department of Earth and Marine Sciences (DiSTeM), University of Palermo", it: "Dipartimento di Scienze della Terra e del Mare (DiSTeM), Università di Palermo"}
+  start: 2021
+  end: 2024
+  kind: position
+- id: cnr-researcher
   title: {en: Researcher, it: Ricercatrice}
-  org: {en: "Institute for Biomedical Research and Innovation (IRIB, formerly IBIM), National Research Council (CNR)", it: "Istituto per la Ricerca e l'Innovazione Biomedica (IRIB, già IBIM), Consiglio Nazionale delle Ricerche (CNR)"}
+  org: {en: "Institute for Biomedical Research and Innovation (IRIB), National Research Council (CNR)", it: "Istituto per la Ricerca e l'Innovazione Biomedica (IRIB), Consiglio Nazionale delle Ricerche (CNR)"}
   place: Palermo
-  start: 2015
+  start: 2019
   end: 2021
   kind: position
   description:
-    en: Environmental epidemiology and statistical methods for paediatric respiratory and allergic diseases.
-    it: Epidemiologia ambientale e metodi statistici per le malattie respiratorie e allergiche dell'età pediatrica.
+    en: "Study coordinator, data manager and statistician for a multicentre paediatric asthma trial; then senior research fellow (July–December 2021)."
+    it: "Study coordinator, data manager e statistica di un trial multicentrico sull'asma pediatrica; poi assegnista di ricerca senior (luglio–dicembre 2021)."
+- id: cnr-fellow
+  title: {en: "Research fellow", it: "Assegnista e borsista di ricerca"}
+  org: {en: "Institute of Biomedicine and Molecular Immunology (IBIM, now IRIB), CNR", it: "Istituto di Biomedicina e Immunologia Molecolare (IBIM, poi IRIB), CNR"}
+  place: Palermo
+  start: 2014
+  end: 2019
+  kind: position
+  description:
+    en: Longitudinal models for children with chronic respiratory diseases, questionnaire validation, and a systematic review on anticholinergic drugs for exercise-induced asthma (AIFA).
+    it: Modelli per dati longitudinali in bambini con malattie respiratorie croniche, validazione di questionari e una revisione sistematica sui farmaci anticolinergici nell'asma da sforzo (AIFA).
 - id: karolinska
   title: Visiting researcher
-  org: {en: "Institute of Environmental Medicine (IMM), Karolinska Institutet", it: "Institute of Environmental Medicine (IMM), Karolinska Institutet"}
+  org: {en: "Biostatistics Core, Institute of Environmental Medicine, Karolinska Institutet", it: "Biostatistics Core, Institute of Environmental Medicine, Karolinska Institutet"}
   place: {en: Stockholm, it: Stoccolma}
   start: 2016
   end: 2016
   kind: visiting
+  description:
+    en: "Nonlinear parametric quantile coefficient modelling, with Prof. Matteo Bottai (September–December 2016)."
+    it: "Modelli parametrici non lineari per i coefficienti quantilici, con il Prof. Matteo Bottai (settembre–dicembre 2016)."
+- id: asn
+  title: {en: "National Scientific Qualification as Associate Professor (13/D1 — Statistics)", it: "Abilitazione Scientifica Nazionale a professoressa di seconda fascia (13/D1 — Statistica)"}
+  org: {en: "Italian Ministry of University and Research", it: "Ministero dell'Università e della Ricerca"}
+  start: 2023
+  kind: honor
+- id: sis-accreditation
+  title: {en: "Accredited professional statistician", it: "Accreditamento come statistica professionista"}
+  org: {en: Italian Statistical Society (SIS), it: Società Italiana di Statistica (SIS)}
+  start: 2021
+  kind: honor
+- id: simri-2019
+  title: {en: "Young researcher award", it: "Premio giovane ricercatore"}
+  org: {en: "Italian Paediatric Respiratory Society (SIMRI), XXIII national congress, Bari", it: "Società Italiana per le Malattie Respiratorie Infantili (SIMRI), XXIII congresso nazionale, Bari"}
+  start: 2019
+  kind: honor
+  description:
+    en: Asthma control and urban greenery, a longitudinal cohort study.
+    it: Controllo dell'asma e verde urbano, uno studio longitudinale di coorte.
+- id: dseas-2017
+  title: {en: "Young researcher award 2017", it: "Premio giovane ricercatore 2017"}
+  org: {en: "Department of Economics, Business and Statistics (SEAS), University of Palermo", it: "Dipartimento di Scienze Economiche, Aziendali e Statistiche (SEAS), Università di Palermo"}
+  start: 2018
+  kind: honor
+- id: simri-2016
+  title: {en: "Young researcher award", it: "Premio giovane ricercatore"}
+  org: {en: "SIMRI, XX national congress, Rome", it: "SIMRI, XX congresso nazionale, Roma"}
+  start: 2016
+  kind: honor
+  description:
+    en: Transition probabilities for FEV1 and FEV1/FVC in a cohort of asthmatic children.
+    it: Probabilità di transizione per FEV1 e FEV1/FVC in una coorte di bambini asmatici.
+- id: copedia-2015
+  title: Best abstract award
+  org: {en: "2nd World Congress on Controversies in Pediatrics (CoPedia), Budapest", it: "2nd World Congress on Controversies in Pediatrics (CoPedia), Budapest"}
+  start: 2015
+  kind: honor
 - id: cste
-  title: {en: "Member of the Scientific Council, Data Observatory", it: "Componente del Consiglio scientifico, Osservatorio Dati"}
+  title: {en: "Scientific Council, head of the Data Observatory", it: "Consiglio scientifico, responsabile dell'Osservatorio Dati"}
   org: {en: "University Centre for Sustainability and Ecological Transition (CSTE), University of Palermo", it: "Centro di Sostenibilità e Transizione Ecologica di Ateneo (CSTE), Università di Palermo"}
   start: 2025
   end: 2028
   kind: service
+- id: aies-2026
+  title: {en: "Technical committee", it: "Comitato tecnico"}
+  org: "International Conference on Artificial Intelligence and Educational Systems (AIES 2026), Kunming"
+  start: 2026
+  end: 2026
+  kind: service
+- id: giunta
+  title: {en: "Member of the Department Board", it: "Componente della Giunta di Dipartimento"}
+  org: DiSTeM
+  start: 2025
+  kind: service
+- id: aq
+  title: {en: "Quality assurance committees of the MSc programmes in Natural Sciences (2022–) and Marine Biology (2025–)", it: "Commissioni AQ dei corsi di laurea magistrale in Scienze della Natura (dal 2022) e Biologia Marina (dal 2025)"}
+  org: DiSTeM
+  start: 2022
+  kind: service
+- id: third-mission
+  title: {en: "Third-mission committee; department website and social media", it: "Commissione terza missione; sito web e social del dipartimento"}
+  org: DiSTeM
+  start: 2022
+  kind: service
 - id: master-ml
-  title: {en: "Second-level Master's in Machine Learning and Big Data", it: "Master di II livello in Machine Learning e Big Data"}
+  title: {en: "Second-level Master's in Machine Learning and Big Data in Precision Medicine and Biomedical Research", it: "Master di II livello in Machine Learning e Big Data nella medicina di precisione e nella ricerca biomedica"}
   org: {en: University of Padua, it: Università di Padova}
   start: 2020
   kind: education
+  description:
+    en: "Thesis: a RuleFit model to predict the onset of COPD."
+    it: "Tesi: un modello predittivo dell'insorgenza di BPCO mediante RuleFit."
 - id: phd
-  title: {en: "PhD in Economic, Statistical, Psychological and Social Sciences", it: "Dottorato in Scienze Economiche, Statistiche, Psicologiche e Sociali"}
+  title: {en: "PhD in Economic, Statistical, Psychological and Social Sciences — Doctor Europaeus", it: "Dottorato in Scienze Economiche, Statistiche, Psicologiche e Sociali — Doctor Europaeus"}
   org: {en: University of Palermo, it: Università di Palermo}
   start: 2018
   kind: education
   description:
-    en: "Thesis: induced smoothing in lasso regression."
-    it: "Tesi: induced smoothing nella regressione lasso."
+    en: "Thesis: induced smoothing in LASSO regression."
+    it: "Tesi: induced smoothing nella regressione LASSO."
 - id: msc
-  title: {en: MSc in Statistical Science, it: Laurea magistrale in Scienze Statistiche}
+  title: {en: "MSc in Statistical Science (110/110 cum laude)", it: "Laurea magistrale in Scienze Statistiche (110/110 e lode)"}
   org: {en: University of Palermo, it: Università di Palermo}
   start: 2014
   kind: education
+  description:
+    en: "Thesis: multi-state Markov models for the determinants of asthma control in children."
+    it: "Tesi: modelli multi-stato di Markov per i determinanti del controllo dell'asma in età pediatrica."
 - id: bsc
-  title: {en: BSc in Statistics, it: Laurea in Statistica}
+  title: {en: "BSc in Statistics and Computer Science for Data Management and Analysis (110/110 cum laude)", it: "Laurea in Statistica e Informatica per la Gestione e l'Analisi dei Dati (110/110 e lode)"}
   org: {en: University of Palermo, it: Università di Palermo}
   start: 2012
   kind: education
+- id: memberships
+  title: {en: "Member of SIS, SISMEC, the Italian Society of Ecology (SItE) and CoNISMa", it: "Socia di SIS, SISMEC, Società Italiana di Ecologia (SItE) e CoNISMa"}
+  org: {en: "previously the Statistical Modelling Society (2016–2018)", it: "in passato della Statistical Modelling Society (2016–2018)"}
+  start: 2020
+  kind: membership

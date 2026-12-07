@@ -26,9 +26,85 @@ themes:
 links:
   10.1177/0962280219842890:
     - {label: islasso, url: "https://CRAN.R-project.org/package=islasso"}
-extra: []
-# Voci da escludere (espressioni sul titolo): lavori di omonimi, risposte ai revisori, errata
+extra:
+  - id: extra-sds2024-sensitivity
+    title: "Sensitivity mapping as a tool to support siting of offshore wind farms and increase citizens' acceptability"
+    authors: [Giovanna Cilluffo, Gianluca Sottile, Laura Ciriminna, Geraldina Signa, Agostino Tomasello, Salvatrice Vizzini]
+    venue: Proceedings of the Statistics and Data Science 2024 Conference (ISBN 978-88-5509-645-4)
+    year: 2024
+    type: proceedings
+    themes: [learning, marine]
+  - id: extra-francoangeli-2021
+    title: "Verde urbano e allergie respiratorie nei bambini: cosa sappiamo"
+    authors: [Stefania La Grutta, Giovanna Cilluffo, Salvatore Fasola]
+    venue: "Emergenza e qualità della vita nelle città, FrancoAngeli (ISBN 978-88-351-0907-5)"
+    year: 2021
+    type: chapter
+    themes: [env-health]
+  - id: extra-pp-2020-device
+    title: "Ruolo dei nuovi device “intelligenti” nell'educazione ed aderenza del bambino asmatico"
+    authors: [Giuliana Ferrante, Salvatore Fasola, Laura Montalbano, Giovanna Cilluffo, Velia Malizia, Stefania La Grutta]
+    venue: Pneumologia Pediatrica 20(79)
+    year: 2020
+    type: article
+    url: https://simri.it/_getFile.php?idFile=1625
+    themes: [env-health]
+  - id: extra-pp-2019-controllo
+    title: "Associazione tra controllo dell'asma e fattori di rischio ambientali: uno studio longitudinale su una coorte di pazienti asmatici"
+    authors: [Giovanna Cilluffo, Salvatore Fasola, Laura Montalbano, Giuliana Ferrante, Velia Malizia, Andrea Ranzi, Chiara Badaloni, Stefania La Grutta]
+    venue: Pneumologia Pediatrica 19(76)
+    year: 2019
+    type: article
+    themes: [env-health]
+  - id: extra-pp-2019-tecnologie
+    title: "Le tecnologie innovative nell'assistenza respiratoria"
+    authors: [Laura Montalbano, Giovanna Cilluffo, Velia Malizia, Salvatore Fasola, Giuliana Ferrante, Stefania La Grutta]
+    venue: Pneumologia Pediatrica 19(74)
+    year: 2019
+    type: article
+    url: http://hdl.handle.net/10447/365586
+    themes: [env-health]
+  - id: extra-pp-2018-genitori
+    title: "Conoscenze e pratiche dei genitori di bambini asmatici: effetto sul numero di attacchi e di accessi in pronto soccorso"
+    authors: [Salvatore Fasola, Giovanna Cilluffo, Laura Montalbano, Giuliana Ferrante, Velia Malizia, Stefania La Grutta]
+    venue: Pneumologia Pediatrica 18(72)
+    year: 2018
+    type: article
+    themes: [env-health]
+  - id: extra-pp-2018-inquinamento
+    title: "Inquinamento ambientale, fumo e asma grave"
+    authors: [Stefania La Grutta, Giuliana Ferrante, Giovanna Cilluffo, Salvatore Fasola, Laura Montalbano, Velia Malizia]
+    venue: Pneumologia Pediatrica 18(72)
+    year: 2018
+    type: article
+    url: http://hdl.handle.net/10447/341455
+    themes: [env-health]
+  - id: extra-iwsm2017
+    title: "Score inference in LASSO regression"
+    authors: [Giovanna Cilluffo, Gianluca Sottile, Stefania La Grutta, Vito M. R. Muggeo]
+    venue: Proceedings of the 32nd International Workshop on Statistical Modelling, Groningen
+    year: 2017
+    type: proceedings
+    url: https://iwsm2017.webhosting.rug.nl/IWSM2017V1.pdf
+    themes: [learning]
+  - id: extra-pp-2016-fev1
+    title: "Probabilità di transizione per FEV1 e FEV1/FVC in una coorte di bambini asmatici ambulatoriali"
+    authors: [Giovanna Cilluffo, Salvatore Fasola, Laura Montalbano, Giuliana Ferrante, Velia Malizia, Stefania La Grutta]
+    venue: Pneumologia Pediatrica 16(64)
+    year: 2016
+    type: article
+    themes: [env-health, learning]
+  - id: extra-pp-2015-ic
+    title: "Indicatore Composto (IC) per la valutazione multidimensionale baseline dell'impatto dell'asma in pazienti ambulatoriali non trattati: studio pilota"
+    authors: [Laura Montalbano, Giovanna Cilluffo, Salvatore Fasola, Giuliana Ferrante, Velia Malizia, Stefania La Grutta]
+    venue: Pneumologia Pediatrica 15(60)
+    year: 2015
+    type: article
+    themes: [env-health]
+# Voci da escludere (espressioni sul titolo): lavori di omonimi, risposte ai revisori, errata,
+# e un articolo SIMRI che OpenAlex le attribuisce ma che non è nel suo CV
 exclude_titles:
+  - "^Nuovi aspetti pratici nella nebulizzazione"
   - "nitrati come inibitori di corrosione"
   - "^Author response for"
   - "^Erratum$"

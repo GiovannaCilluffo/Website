@@ -8,7 +8,7 @@
     <article class="proj proj-{{ p.kind }}">
       <p class="proj-kind">{{ t['projects_kind_' ~ p.kind|replace('-', '_')] }}</p>
       <h3>{{ m.L(p.title) }}</h3>
-      <p class="proj-meta">{{ m.T(p.role) }}{% if p.funder %}, {{ p.funder }}{% endif %}{% if p.code %} ({{ p.code }}){% endif %}, {{ p.period }}</p>
+      <p class="proj-meta">{{ m.T(p.role) }}{% if p.funder %}, {{ p.funder }}{% endif %}{% if p.code %} ({{ p.code }}){% endif %}, {{ m.T(p.period) }}</p>
       <p>{{ m.L(p.summary) }}</p>
       <p class="proj-links">{{ m.links(p.links) }}</p>
     </article>
@@ -17,7 +17,7 @@
   {% if others %}
   <ul class="proj-others">
     {% for p in (others if in_page else others[:4]) %}
-    <li class="other-{{ p.kind }}"><p class="proj-kind">{{ t['projects_kind_' ~ p.kind|replace('-', '_')] }}</p><h3>{{ m.L(p.title) }}</h3><p class="proj-meta">{% if p.funder %}{{ p.funder }}{% if p.code %} ({{ p.code }}){% endif %}. {% endif %}{{ m.T(p.role) }}, {{ p.period }}</p>{% if p.summary %}<p>{{ m.L(p.summary) }}</p>{% endif %}<p class="proj-links">{{ m.links(p.links) }}</p></li>
+    <li class="other-{{ p.kind }}"><p class="proj-kind">{{ t['projects_kind_' ~ p.kind|replace('-', '_')] }}</p><h3>{{ m.L(p.title) }}</h3><p class="proj-meta">{% if p.funder %}{{ p.funder }}{% if p.code %} ({{ p.code }}){% endif %}. {% endif %}{{ m.T(p.role) }}, {{ m.T(p.period) }}</p>{% if p.summary %}<p>{{ m.L(p.summary) }}</p>{% endif %}<p class="proj-links">{{ m.links(p.links) }}</p></li>
     {% endfor %}
   </ul>
   {% if not in_page and others|length > 4 %}<p><a class="more" href="{{ url_for('projects', lang) }}">{{ t.projects_all }} ({{ site.projects|length }})</a></p>{% endif %}

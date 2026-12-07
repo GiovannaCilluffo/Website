@@ -1,17 +1,138 @@
+# Interventi da relatrice (dal CV). kind: invited / talk / poster
+- id: icsds-2025
+  date: 2025-12-15
+  title: "Addressing data imbalance in habitat suitability modeling: strategies for improving ecological prediction and conservation outcomes"
+  authors: Giovanna Cilluffo, Gianluca Sottile
+  event: 2025 IMS International Conference on Statistics and Data Science (ICSDS)
+  place: {en: Seville, it: Siviglia}
+  kind: poster
+- id: aixb-2025
+  date: 2025-10-01
+  title: "Mapping marine biodiversity vulnerability for offshore wind development: insights from Pantelleria Island"
+  event: Artificial Intelligence x Business (AIxB 2025)
+  place: Laguna Hills, California
+  kind: invited
+  link: https://doi.org/10.1109/aixb65684.2025.00033
+  files:
+    - {label: {en: Slides, it: Slide}, url: "https://drive.google.com/file/d/1wmRbmxnh_8JAS041Rn_cGnwtVLfQamuA/view"}
 - id: asvis-2025
   date: 2025-05-15
   title: {en: "Vulnerability of marine species to offshore wind farms: the WIMBY project in Pantelleria", it: "Vulnerabilità di specie marine agli impianti eolici offshore: il progetto WIMBY a Pantelleria"}
   event: {en: "Sustainable Development Festival (ASviS) — CSTE, University of Palermo", it: "Festival dello Sviluppo Sostenibile (ASviS) — CSTE, Università di Palermo"}
   place: Palermo
-  kind: talk
+  kind: invited
+  link: https://www.unipa.it/strutture/centro-sostenibilita/.content/documenti/new_CSTE_doc/2025_doc/programma-evento-Festival-ASviS-15-maggio.pdf
   files:
     - {label: {en: Slides (PDF), it: Slide (PDF)}, url: "https://www.unipa.it/strutture/centro-sostenibilita/.content/documenti/new_CSTE_doc/2025_doc/slide_Asvis2025/Cilluffo.pdf"}
-- id: sis-2025
-  date: 2025-06-16
-  title: "Assessing habitat suitability and vulnerability for marine species in offshore wind farm planning: a case study of Pantelleria Island"
+- id: sds-2024
+  date: 2024-04-11
+  title: "Sensitivity mapping as a tool to support siting of offshore wind farms and increase citizens' acceptability"
   authors: Giovanna Cilluffo, Gianluca Sottile, Laura Ciriminna, Geraldina Signa, Agostino Tomasello, Salvatrice Vizzini
-  event: SIS 2025 — Statistics for Innovation
-  place: Genova
+  event: Statistics and Data Science 2024 Conference (SIS)
+  place: Palermo
   kind: talk
-  link: https://doi.org/10.1007/978-3-031-96303-2_73
-  draft: true
+  link: https://sds2024.unipa.it
+- id: bluesealand-2023
+  date: 2023-10-18
+  title: {en: "Sicilian coastal areas as potential sites for mariculture and shellfish farming", it: "Aree costiere della Sicilia come potenziali siti per maricoltura e molluschicoltura"}
+  event: Blue Sea Land
+  place: Mazara del Vallo
+  kind: invited
+  link: https://www.bluesealand.net/convegni-e-workshop/
+- id: site-2023
+  date: 2023-09-06
+  title: "Offshore wind farm development: a preliminary study on potential environmental impacts at the Island of Pantelleria"
+  authors: Giovanna Cilluffo, Laura Ciriminna, Claudio Moscoloni, Geraldina Signa, F. Viotti, Agostino Tomasello, Giuseppe Giorgi, Salvatrice Vizzini
+  event: XXXII Congress of the Italian Society of Ecology (SItE)
+  place: Catania
+  kind: poster
+- id: graspa-2023
+  date: 2023-07-10
+  title: "Environmental exposure indicators and respiratory health in asthmatic children: a case study"
+  event: GRASPA 2023
+  place: Palermo
+  kind: poster
+- id: rias-2021
+  date: 2021-11-17
+  title: {en: "Urban greenery and children's respiratory health: case studies", it: "Il verde urbano e la salute respiratoria dei bambini: casi studio"}
+  event: {en: "Workshop of the Italian Environment and Health Network (RIAS)", it: "Workshop Rete Italiana Ambiente e Salute (RIAS)"}
+  place: online
+  kind: invited
+  link: https://www.irib.cnr.it/workshop-spazi-verdi-e-salute/
+- id: biotech-2021
+  date: 2021-09-28
+  title: {en: "Machine learning for precision medicine", it: "Machine learning per la medicina di precisione"}
+  authors: Giovanna Cilluffo, Salvatore Fasola
+  event: European Biotech Week 2021 (CNR)
+  place: {en: Italy, it: Italia}
+  kind: invited
+  link: http://www.ibiom.cnr.it/wp-content/uploads/2021/09/LOCANDINA-EBW-2021-26_07_2021.pdf
+- id: eptri-2020
+  date: 2020-04-02
+  title: "Exposure to polycyclic aromatic hydrocarbons, hair nicotine, normalized vegetation index and lung function in a cohort of outpatient children with asthma"
+  event: EPTRI Open Meeting
+  place: online
+  kind: poster
+- id: simri-2019
+  date: 2019-10-10
+  title: {en: "Asthma control and urban greenery: a longitudinal study in a cohort of asthmatic patients", it: "Associazione tra controllo dell'asma e verde urbano: uno studio longitudinale su una coorte di pazienti asmatici"}
+  event: {en: XXIII National Congress of SIMRI, it: XXIII Congresso Nazionale SIMRI}
+  place: Bari
+  kind: talk
+  award: {en: Young researcher award, it: Premio giovane ricercatore}
+- id: iss-2018
+  date: 2018-12-03
+  title: "Greenness and air pollution exposure on children health: a cross-sectional study in southern Italy"
+  event: Health and Climate Change 2018 — Istituto Superiore di Sanità
+  place: {en: Rome, it: Roma}
+  kind: talk
+- id: iwsm-2017
+  date: 2017-07-03
+  title: Score inference in LASSO regression
+  authors: Giovanna Cilluffo, Gianluca Sottile, Stefania La Grutta, Vito M. R. Muggeo
+  event: 32nd International Workshop on Statistical Modelling (IWSM)
+  place: {en: "Groningen, the Netherlands", it: "Groninga, Paesi Bassi"}
+  kind: talk
+  files:
+    - {label: {en: Proceedings (PDF), it: Atti (PDF)}, url: "https://iwsm2017.webhosting.rug.nl/IWSM2017V1.pdf"}
+- id: simri-2016
+  date: 2016-10-13
+  title: {en: "Transition probabilities for FEV1 and FEV1/FVC in a cohort of asthmatic outpatient children", it: "Probabilità di transizione per FEV1 e FEV1/FVC in una coorte di bambini asmatici ambulatoriali"}
+  event: {en: XX National Congress of SIMRI, it: XX Congresso Nazionale SIMRI}
+  place: {en: Rome, it: Roma}
+  kind: talk
+  award: {en: Young researcher award, it: Premio giovane ricercatore}
+- id: iwsm-2016
+  date: 2016-07-04
+  title: The induced smoothed lasso
+  authors: Giovanna Cilluffo, Salvatore Fasola, Vito M. R. Muggeo, Stefania La Grutta
+  event: 31st International Workshop on Statistical Modelling (IWSM)
+  place: {en: "Rennes, France", it: "Rennes, Francia"}
+  kind: talk
+- id: ers-2016
+  date: 2016-09-03
+  title: "Measuring lung function in asthmatic children: a spirometry and forced oscillation technique (FOT) comparison"
+  event: ERS International Congress 2016
+  place: London
+  kind: poster
+  link: https://doi.org/10.1183/13993003.congress-2016.pa3135
+- id: copedia-2015
+  date: 2015-04-16
+  title: Role of host and environment risk factors for asthma by gender
+  event: 2nd World Congress on Controversies in Pediatrics (CoPedia)
+  place: Budapest
+  kind: talk
+  award: {en: Best abstract award, it: Premio miglior abstract}
+- id: ers-2015
+  date: 2015-09-26
+  title: Lower probability of FEV1 improvement in asthmatic children exposed to passive smoke
+  event: ERS International Congress 2015
+  place: Amsterdam
+  kind: poster
+  link: https://doi.org/10.1183/13993003.congress-2015.pa4509
+- id: eaaci-2015
+  date: 2015-03-01
+  title: Fractional exhaled nitric oxide and bronchodilator response in subjects with and without asthma
+  event: EAACI Allergy School on Early Diagnosis and Treatment of Allergic Diseases in Childhood
+  place: Taormina
+  kind: poster

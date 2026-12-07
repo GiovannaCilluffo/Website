@@ -1,29 +1,32 @@
+# Ordine: in evidenza (featured) e poi gli altri, dal più recente. In home compaiono i primi 4 non in evidenza.
+- id: breathe
+  title: BREATHE — Big data, IoT and AI for air pollution and asthma exacerbations
+  kind: funded
+  funder: PRIN 2022 — MUR
+  code: 2022EC49YC
+  role: {en: "Head of the University of Palermo research unit; Principal Investigator since December 2025", it: "Responsabile dell'unità di ricerca dell'Università di Palermo; Principal Investigator da dicembre 2025"}
+  period: 2023 – 2026
+  summary:
+    en: Wearable sensors, personal air-quality monitors and machine learning to link each patient's exposure to air pollution with asthma exacerbations. Partners — University of Padova (coordinator), Palermo and Pavia. I led the systematic review of machine-learning models for predicting exacerbations.
+    it: Sensori indossabili, centraline personali per la qualità dell'aria e machine learning per collegare l'esposizione di ciascun paziente all'inquinamento con le esacerbazioni asmatiche. Partner — Università di Padova (coordinatrice), Palermo e Pavia. Ho guidato la revisione sistematica sui modelli di machine learning per la previsione delle esacerbazioni.
+  links:
+    - {label: {en: Project sheet, it: Scheda del progetto}, url: "https://www.dei.unipd.it/system/files/PRIN2022_BREATHE_Vettoretti_0.pdf"}
+    - {label: {en: Systematic review (AI Review 2026), it: Revisione sistematica (AI Review 2026)}, url: "https://doi.org/10.1007/s10462-026-11536-3"}
+  featured: true
 - id: wimby
   title: WIMBY — Wind In My BackYard
   kind: funded
   funder: Horizon Europe
   code: GA 101083460
   role: {en: "Research team, University of Palermo unit (DiSTeM)", it: "Gruppo di ricerca, unità dell'Università di Palermo (DiSTeM)"}
-  period: 2023 – 2025
+  period: 2023 –
   summary:
-    en: Holistic modelling tools for the social and environmental sustainability of large wind farms in the EU. With Pantelleria as the Italian pilot site, I build ecological niche models that map where marine species are most vulnerable to offshore wind development.
-    it: Strumenti di modellazione olistica per la sostenibilità sociale e ambientale dei grandi parchi eolici nell'UE. Con Pantelleria come sito pilota italiano, sviluppo modelli di nicchia ecologica che mappano le aree in cui le specie marine sono più vulnerabili all'eolico offshore.
+    en: Holistic modelling tools for the social and environmental sustainability of large wind farms in the EU. With Pantelleria as the Italian pilot site, I build ecological niche models and sensitivity maps of where marine species are most vulnerable to offshore wind development.
+    it: Strumenti di modellazione olistica per la sostenibilità sociale e ambientale dei grandi parchi eolici nell'UE. Con Pantelleria come sito pilota italiano, sviluppo modelli di nicchia ecologica e mappe di sensibilità delle aree in cui le specie marine sono più vulnerabili all'eolico offshore.
   links:
+    - {label: CORDIS, url: "https://cordis.europa.eu/project/id/101083460"}
     - {label: {en: Paper in Scientific Reports, it: Articolo su Scientific Reports}, url: "https://doi.org/10.1038/s41598-026-66186-w"}
     - {label: {en: "Talk slides (ASviS 2025, IT)", it: "Slide dell'intervento (ASviS 2025)"}, url: "https://www.unipa.it/strutture/centro-sostenibilita/.content/documenti/new_CSTE_doc/2025_doc/slide_Asvis2025/Cilluffo.pdf"}
-  featured: true
-- id: breathe
-  title: BREATHE — Big data, IoT and AI for air pollution and asthma exacerbations
-  kind: funded
-  funder: PRIN 2022 — MUR
-  code: 2022EC49YC
-  role: {en: "Participant (PI: Dr M. Vettoretti, University of Padova)", it: "Partecipante (PI: Dr.ssa M. Vettoretti, Università di Padova)"}
-  period: 2023 – 2025
-  summary:
-    en: Machine learning to anticipate asthma attacks from environmental and personal data. I led the systematic review of machine-learning approaches for predicting asthma exacerbations (Artificial Intelligence Review, 2026).
-    it: Machine learning per anticipare le crisi d'asma a partire da dati ambientali e personali. Ho guidato la revisione sistematica sugli approcci di machine learning per la previsione delle esacerbazioni asmatiche (Artificial Intelligence Review, 2026).
-  links:
-    - {label: {en: Systematic review, it: Revisione sistematica}, url: "https://doi.org/10.1007/s10462-026-11536-3"}
   featured: true
 - id: islasso
   title: islasso — the induced smoothed lasso
@@ -31,52 +34,242 @@
   role: {en: Co-author of the method and of the R package, it: Co-autrice del metodo e del pacchetto R}
   period: 2019 –
   summary:
-    en: The method from my PhD, turned into an R package on CRAN — hypothesis tests and confidence intervals for lasso regression in high-dimensional (generalised) linear models.
-    it: Il metodo del mio dottorato, diventato un pacchetto R su CRAN — test d'ipotesi e intervalli di confidenza per la regressione lasso in modelli lineari (generalizzati) ad alta dimensionalità.
+    en: The method from my PhD (Doctor Europaeus), turned into an R package on CRAN — hypothesis tests and confidence intervals for lasso regression in high-dimensional (generalised) linear models.
+    it: Il metodo del mio dottorato (Doctor Europaeus), diventato un pacchetto R su CRAN — test d'ipotesi e intervalli di confidenza per la regressione lasso in modelli lineari (generalizzati) ad alta dimensionalità.
   links:
     - {label: CRAN, url: "https://CRAN.R-project.org/package=islasso"}
     - {label: GitHub, url: "https://github.com/gianluca-sottile/islasso"}
     - {label: {en: Paper (SMMR 2019), it: Articolo (SMMR 2019)}, url: "https://doi.org/10.1177/0962280219842890"}
   featured: true
+- id: nbfc
+  title: NBFC — National Biodiversity Future Center
+  kind: funded
+  funder: PNRR — NextGenerationEU
+  role: {en: "Research team, Line 3 “Innovative strategies to conserve marine biodiversity and achieve EU targets”", it: "Gruppo di ricerca, Linea 3 “Innovative strategies to conserve marine biodiversity and achieve EU targets”"}
+  period: 2022 –
+  summary:
+    en: Italy's national research centre on biodiversity. Statistical analyses of seagrass responses to volcanic CO₂ vents and of carbon stocks in protected blue-carbon systems.
+    it: Il centro nazionale di ricerca sulla biodiversità. Analisi statistiche sulle risposte della posidonia ai vent vulcanici di CO₂ e sugli stock di carbonio negli ecosistemi blue carbon protetti.
+  links:
+    - {label: NBFC, url: "https://www.nbfc.it"}
+- id: return
+  title: RETURN — multi-Risk sciEnce for resilienT commUnities undeR a changiNg climate
+  kind: funded
+  funder: PNRR — Extended Partnership PE3
+  role: {en: "Research team, Spoke VS4 “Environmental degradation”", it: "Gruppo di ricerca, Spoke VS4 “Environmental degradation”"}
+  period: 2022 –
+  summary:
+    en: Combined effects of climate change and contamination on habitat-forming species, from Posidonia oceanica at volcanic vents to transplanted meadows in polluted coastal areas.
+    it: Effetti combinati di cambiamenti climatici e contaminazione sulle specie habitat-formatrici, dalla posidonia nei vent vulcanici alle praterie trapiantate in aree costiere inquinate.
+  links:
+    - {label: RETURN, url: "https://www.fondazionereturn.it"}
+    - {label: "Limnology & Oceanography Letters (2024)", url: "https://doi.org/10.1002/lol2.10368"}
+    - {label: "J. Environmental Management (2024)", url: "https://doi.org/10.1016/j.jenvman.2024.121008"}
+- id: turtleback
+  title: TURTLEBACK — Backtracking sea-turtle strandings in the Mediterranean
+  kind: funded
+  funder: PRIN 2022 PNRR — MUR
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: 2023 – 2025
+  summary:
+    en: Multiple backtrack analysis of strandings to map hazardous interactions between human pressures and sea turtles.
+    it: Analisi a ritroso degli spiaggiamenti per mappare le interazioni pericolose tra pressioni antropiche e tartarughe marine.
+  links:
+    - {label: Environmental Pollution (2026), url: "https://doi.org/10.1016/j.envpol.2026.127681"}
+- id: maremag
+  title: MareMag LIFE — Innovative marine magnesium minerals
+  kind: funded
+  funder: EU LIFE Programme
+  code: LIFE23-ENV-IT-MareMag
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: 2024 –
+  summary:
+    en: A low-carbon route to magnesium hydroxide from the residual brines of Mediterranean saltworks.
+    it: Una filiera a basse emissioni per l'idrossido di magnesio, ricavato dalle salamoie residue delle saline del Mediterraneo.
+  links:
+    - {label: LIFE, url: "https://webgate.ec.europa.eu/life/publicWebsite/project/LIFE23-ENV-IT-MareMag-LIFE-101147407/innovative-marine-magnesium-minerals-for-a-circular-safe-and-sustainable-chemicals-production"}
+- id: tellus4cer
+  title: TELLUS4CER — Strategic raw materials for ceramics
+  kind: funded
+  funder: MASE — Mission Innovation 2.0
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: 2025 –
+  summary:
+    en: Local, low-impact use of critical raw materials for ceramics (urban mining and eco-design).
+    it: Uso locale e a basso impatto delle materie prime critiche per la ceramica (urban mining ed eco-progettazione).
+- id: rinasce
+  title: RINASCE — Environmental recovery of the Stagnone di Marsala
+  kind: funded
+  funder: PO FESR Sicilia 2014–2020
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: PO FESR 2014–2020
+  summary:
+    en: Operational applications and scenarios for restoring the Stagnone lagoon (Natura 2000 network).
+    it: Applicazioni operative e scenari per il recupero della laguna dello Stagnone (Rete Natura 2000).
+- id: sos
+  title: SOS — La Sostenibilità Orienta la Sicilia
+  kind: funded
+  funder: Regione Siciliana
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: {en: ongoing, it: in corso}
+- id: holothurians
+  title: {en: "Sea cucumber and sea urchin stocks: management plans", it: "Stock di oloturie e ricci di mare: piani di gestione"}
+  kind: funded
+  funder: PO FEAMP 2014–2020 (1.39, 1.40)
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: 2022
+  summary:
+    en: Knowledge base for managing the harvest and conservation of Mediterranean sea cucumbers (national scale) and of sea cucumbers and sea urchins in Posidonia meadows of Calabrian SCIs.
+    it: Basi conoscitive per la gestione del prelievo e la conservazione delle oloturie mediterranee (scala nazionale) e di oloturie e ricci di mare nelle praterie di posidonia dei SIC calabresi.
+- id: insail
+  title: INSAIL — Advanced, integrated and sustainable aquaculture
+  kind: funded
+  funder: PNR 2015–2020 — MUR
+  code: ARS01_00934
+  role: {en: Statistical data analysis, it: Elaborazione statistica dei dati}
+  period: 2021 – 2024
+  links:
+    - {label: Frontiers in Marine Science (2024), url: "https://doi.org/10.3389/fmars.2024.1381836"}
+- id: teti
+  title: TETI — Innovative technologies for control, monitoring and safety at sea
+  kind: funded
+  funder: PON 2014–2020 — MUR
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: 2021 – 2024
+- id: emme
+  title: EMME — Exploring the fate of Mediterranean microplastics
+  kind: funded
+  funder: PRIN — MUR
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: 2020 – 2023
+- id: foodclic
+  title: FOOD-CLIC — Sea-ice changes and the Ross Sea food web
+  kind: funded
+  funder: PNRA — Italian National Antarctic Research Programme
+  code: PNRA18_00295
+  role: {en: Research team, it: Gruppo di ricerca}
+  period: 2021 – 2023
+- id: marine-hazard
+  title: Marine Hazard
+  kind: funded
+  funder: PON Ricerca e Competitività 2007–2013
+  code: PON03PE_00203_1
+  role: {en: Research team (CoNISMa), it: Gruppo di ricerca (CoNISMa)}
+  period: 2021 – 2023
+  summary:
+    en: Innovative technologies to identify, monitor and mitigate natural and anthropogenic contamination at sea.
+    it: Tecnologie innovative per identificare, monitorare e mitigare la contaminazione naturale e antropica del mare.
+- id: conisma
+  title: {en: "Statistical consultancy for CoNISMa", it: "Consulenze statistiche per il CoNISMa"}
+  kind: research
+  role: {en: Collaboration contracts, it: Contratti di collaborazione}
+  period: 2023 – 2026
+  summary:
+    en: Mapping Sicilian coastal areas suitable for mariculture and shellfish farming (PO FEAMP, Regione Siciliana, 2023); Posidonia transplants and monitoring for the Elba–mainland power link (Terna, 2023); restoration of seagrass, coralligenous and Cystoseira habitats (PNRR MER, 2026).
+    it: Mappatura delle aree costiere siciliane adatte a maricoltura e molluschicoltura (PO FEAMP, Regione Siciliana, 2023); trapianti e monitoraggi di posidonia per il collegamento elettrico Elba–Continente (Terna, 2023); ripristino di habitat a fanerogame, coralligeno e Cystoseira (PNRR MER, 2026).
 - id: climactions
   title: CLIMACTIONS — Urban interventions for climate change adaptation and health
-  kind: research
-  funder: CCM 2019 — Ministry of Health
-  role: {en: Palermo school case study (CNR), it: Caso di studio sulle scuole di Palermo (CNR)}
+  kind: funded
+  funder: CCM — Ministry of Health
+  role: {en: "Research team, CNR Palermo (coordinator: Dr P. Michelozzi)", it: "Gruppo di ricerca, CNR Palermo (coordinatrice: Dr.ssa P. Michelozzi)"}
   period: 2020 – 2025
   summary:
-    en: Effects of a green-area maintenance intervention next to a primary school in Palermo on children's respiratory and allergic health.
-    it: Effetti di un intervento di manutenzione dell'area verde adiacente a una scuola primaria di Palermo sulla salute respiratoria e allergica dei bambini.
+    en: Effects of a green-area intervention next to a primary school in Palermo on children's respiratory and allergic health.
+    it: Effetti di un intervento sull'area verde adiacente a una scuola primaria di Palermo sulla salute respiratoria e allergica dei bambini.
   links:
     - {label: Epidemiologia & Prevenzione (2025), url: "https://doi.org/10.19191/EP25.2-3.S1.058"}
-  draft: true
-- id: pcto-coastal
-  title: {en: "Studying coastal marine ecosystems: from theory to practice", it: "Lo studio degli ecosistemi marini costieri: dalla teoria alla pratica"}
-  kind: outreach
-  role: {en: Lecturer, it: Docente}
-  period: 2023/24
-  summary:
-    en: Orientation course (PCTO) for secondary-school students at DiSTeM, within the PNRR orientation programme.
-    it: Percorso di orientamento (PCTO) al DiSTeM per studenti delle scuole superiori, nell'ambito dell'orientamento PNRR.
+- id: rias
+  title: {en: "RIAS — Italian Environment and Health Network", it: "RIAS — Rete Italiana Ambiente e Salute"}
+  kind: funded
+  funder: CCM — Ministry of Health
+  role: {en: "Research team, CNR Palermo (coordinator: Dr C. Ancona)", it: "Gruppo di ricerca, CNR Palermo (coordinatrice: Dr.ssa C. Ancona)"}
+  period: 2020 –
+- id: ccm-children
+  title: {en: "Environment, climate and children's health", it: "Ambiente, clima e promozione della salute dei bambini"}
+  kind: funded
+  funder: CCM — Ministry of Health
+  role: {en: "Research team, CNR Palermo (coordinator: Dr E. Dogliotti)", it: "Gruppo di ricerca, CNR Palermo (coordinatrice: Dr.ssa E. Dogliotti)"}
+  period: 2018 –
+- id: nettunit
+  title: NETTUNIT — Tunisia–Italy cross-border environment network
+  kind: funded
+  funder: ENI CBC Italia–Tunisia 2014–2020
+  role: {en: Research team (CNR), it: Gruppo di ricerca (CNR)}
+  period: 2020 –
+- id: cheep
+  title: CHEEP — Cooking Healthy European Paths
+  kind: funded
+  funder: Erasmus+ KA201
+  code: 2020-1-IT02-KA201-079674
+  role: {en: Research team (CNR), it: Gruppo di ricerca (CNR)}
+  period: 2020 –
+- id: aifa-eib
+  title: {en: "Anticholinergic drugs to prevent exercise-induced asthma", it: "Farmaci anticolinergici nella prevenzione dell'asma da esercizio fisico"}
+  kind: funded
+  funder: AIFA
+  code: FARM12H2MT
+  role: {en: "Research fellow — systematic review and statistical analysis (PI: Prof. P. Palange)", it: "Assegnista — revisione sistematica e analisi statistiche (PI: Prof. P. Palange)"}
+  period: 2017 – 2019
   links:
-    - {label: {en: "Programme (PDF, IT)", it: "Programma (PDF)"}, url: "https://www.unipa.it/strutture/orientamento/.content/PNRR_Orientamento/2023_2024/Dipartimenti/Scienze/DISTEM/NaturaAmbiente/Lo-studio-degli-ecosistemi-marini-costieri-dalla-teoria-alla-pratica.pdf"}
+    - {label: Respiratory Medicine (2020), url: "https://doi.org/10.1016/j.rmed.2020.106128"}
+- id: gsk-trial
+  title: {en: "Randomised trial of fluticasone furoate/vilanterol in children with asthma (HZA107116)", it: "Trial randomizzato su fluticasone furoato/vilanterolo in bambini con asma (HZA107116)"}
+  kind: funded
+  funder: GSK
+  role: {en: Study coordinator and data manager, it: Study coordinator e data manager}
+  period: 2019 – 2021
+- id: paediatric-cohorts
+  title: {en: "Paediatric respiratory cohorts and validation studies (CNR Palermo)", it: "Coorti pediatriche respiratorie e studi di validazione (CNR Palermo)"}
+  kind: research
+  role: {en: "Statistician and data manager (PI: Dr S. La Grutta)", it: "Statistica e data manager (PI: Dr.ssa S. La Grutta)"}
+  period: 2014 – 2021
+  summary:
+    en: CHASER (childhood asthma and environment), CARATkids, RAPP-children, Rhino-Rep, therapeutic patient education (TEP), growth-hormone deficiency and prematurely born preschoolers; plus the national networks IPSAN (severe asthma) and the SIMRI task force on sleep-disordered breathing.
+    it: CHASER (asma infantile e ambiente), CARATkids, RAPP-children, Rhino-Rep, educazione terapeutica (TEP), deficit di ormone della crescita e prescolari nati pretermine; più le reti nazionali IPSAN (asma grave) e la task force SIMRI sui disturbi respiratori del sonno.
+  links:
+    - {label: CHASER, url: "https://clinicaltrials.gov/study/NCT02433275"}
+    - {label: CARATkids, url: "https://clinicaltrials.gov/study/NCT02409550"}
+    - {label: RAPP-children, url: "https://clinicaltrials.gov/study/NCT03276416"}
+    - {label: Rhino-Rep, url: "https://clinicaltrials.gov/study/NCT03286049"}
+    - {label: TEP, url: "https://clinicaltrials.gov/study/NCT02636920"}
+    - {label: GHD, url: "https://clinicaltrials.gov/study/NCT02507245"}
+    - {label: {en: Preterm preschoolers, it: Prescolari pretermine}, url: "https://clinicaltrials.gov/study/NCT02636933"}
 - id: sharper
   title: SHARPER — European Researchers' Night
   kind: outreach
-  role: {en: Public engagement, it: Divulgazione}
-  period: Palermo
+  role: {en: Hands-on activities with the DiSTeM marine ecology team, it: Attività con il gruppo di ecologia marina del DiSTeM}
+  period: 2016 – 2025
   summary:
-    en: Public engagement at the European Researchers' Night in Palermo.
-    it: Divulgazione alla Notte Europea dei Ricercatori a Palermo.
+    en: "From asthma video games and urban greenery (CNR, 2016–2020) to the sea: “Lasciatevi entusiasMARE!” (2022), “Tuffiamoci insieme alla scoperta del mondo marino!” (2023), “Il mare che non ti aspetti” (2024), “Sotto la superficie… tra regine e alieni del mare!” (2025)."
+    it: "Dai videogiochi sull'asma e dal verde urbano (CNR, 2016–2020) al mare: “Lasciatevi entusiasMARE!” (2022), “Tuffiamoci insieme alla scoperta del mondo marino!” (2023), “Il mare che non ti aspetti” (2024), “Sotto la superficie… tra regine e alieni del mare!” (2025)."
   links:
-    - {label: SHARPER, url: "https://archivio.sharper-night.it/#events"}
-- id: bluesealand
-  title: Blue Sea Land
+    - {label: "2025", url: "https://www.sharper-night.it/evento/sotto-la-superficietra-regine-e-alieni-del-mare/"}
+    - {label: "2023", url: "https://www.sharper-night.it/evento/dimostrazione-tuffiamoci-insieme-alla-scoperta-del-mondo-marino/"}
+    - {label: "2022", url: "https://www.sharper-night.it/evento/dimostrazione-lasciatevi-entusiasmare/"}
+- id: pcto
+  title: {en: "Orientation courses for secondary schools (PCTO)", it: "Percorsi per le competenze trasversali e l'orientamento (PCTO)"}
   kind: outreach
-  role: {en: Speaker, it: Relatrice}
-  period: Sicilia
+  role: {en: Lecturer, it: Docente}
+  period: 2024 – 2025
   summary:
-    en: Conferences and workshops of Blue Sea Land, the expo on the blue economy and marine resources.
-    it: Convegni e workshop di Blue Sea Land, l'expo sull'economia blu e le risorse del mare.
+    en: "“Studying coastal marine ecosystems: from theory to practice” (2024) and “The DiSTeM research vessel as a place to know and manage the sea” (2025)."
+    it: "“Lo studio degli ecosistemi marini costieri: dalla teoria alla pratica” (2024) e “L'imbarcazione da ricerca del DiSTeM come luogo di conoscenza e gestione del mare” (2025)."
+  links:
+    - {label: {en: "2024 programme (PDF, IT)", it: "Programma 2024 (PDF)"}, url: "https://www.unipa.it/strutture/orientamento/.content/PNRR_Orientamento/2023_2024/Dipartimenti/Scienze/DISTEM/NaturaAmbiente/Lo-studio-degli-ecosistemi-marini-costieri-dalla-teoria-alla-pratica.pdf"}
+- id: oceans-day
+  title: {en: "World Oceans Day — “The Mediterranean, a treasure chest to protect”", it: "Giornata Mondiale degli Oceani — “Mar Mediterraneo: uno scrigno di risorse da tutelare”"}
+  kind: outreach
+  role: {en: DiSTeM team, it: Gruppo DiSTeM}
+  period: 2024
+  links:
+    - {label: {en: Event page, it: Pagina dell'evento}, url: "https://giornatamondialedeglioceani.ingv.it/attivita/sede-palermo/52-mar-mediterraneo-uno-scrigno-di-risorse-da-tutelare-distem/2024-06-06-09-30"}
+- id: bluesealand
+  title: Blue Sea Land 2023
+  kind: outreach
+  role: {en: Invited speaker, it: Relatrice su invito}
+  period: Mazara del Vallo, 2023
+  summary:
+    en: "“Sicilian coastal areas as potential sites for mariculture and shellfish farming”, with A. Mazzola and S. Vizzini."
+    it: "“Aree costiere della Sicilia come potenziali siti per maricoltura e molluschicoltura”, con A. Mazzola e S. Vizzini."
   links:
     - {label: Blue Sea Land, url: "https://www.bluesealand.net/convegni-e-workshop/"}

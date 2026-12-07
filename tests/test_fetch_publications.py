@@ -142,3 +142,13 @@ def test_theme_keywords_match_word_starts_only():
     cfg = [{"id": "marine", "openalex_keywords": ["sea\\b"]}]
     assert fp.suggest_themes({"title": "Seasonal allergic rhinitis research"}, cfg) == []
     assert fp.suggest_themes({"title": "Hazardous seascapes in the Mediterranean sea"}, cfg) == ["marine"]
+
+
+def test_manual_extra_is_dropped_when_openalex_finds_it():
+    works = [{"doi": None, "title": "Inquinamento ambientale, fumo e asma grave", "publication_year": 2018, "type": "article",
+              "primary_location": {"landing_page_url": "http://hdl.handle.net/10447/341455"}, "authorships": []}]
+    ov = {"extra": [{"id": "x1", "title": "Inquinamento ambientale, fumo e asma grave", "year": 2018, "type": "article"},
+                    {"id": "x2", "title": "Only in the CV", "year": 2016, "type": "article"}]}
+    items = fp.process(works, ov, [])
+    assert [p["title"] for p in items].count("Inquinamento ambientale, fumo e asma grave") == 1
+    assert any(p["id"] == "x2" for p in items)

@@ -144,9 +144,13 @@ def process(works: list[dict], overrides: dict, themes_cfg: list[dict]) -> list[
         p["selected"] = p["id"] in selected
         p["links"] = links.get(p["id"], [])
         out.append(p)
+    seen = {norm_title(p["title"]) for p in out}
     for extra in overrides.get("extra") or []:
         rec = {"doi": None, "authors": [], "venue": "", "url": "", "oa_url": None, "citations": None,
                "topic": "", "themes": [], "links": [], **extra}
+        if norm_title(rec["title"]) in seen:  # already found by OpenAlex: keep that record
+            continue
+        rec["themes"] = rec["themes"] or themes.get(str(rec["id"]).lower(), suggest_themes(rec, themes_cfg))
         rec["selected"] = str(rec["id"]).lower() in selected
         out.append(rec)
     out.sort(key=lambda p: (-(p.get("year") or 0), p["title"].lower()))

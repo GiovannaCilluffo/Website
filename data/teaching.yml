@@ -3,26 +3,49 @@
   programme: {en: "MSc in Marine Biology (LM-6)", it: "Laurea magistrale in Biologia Marina (LM-6)"}
   level: MSc
   language: IT
+  ects: 6
+  hours: 64
   years: 2022/23 –
+  current: true
+- id: stat-research
+  title: {en: "Statistics applied to scientific research", it: "Statistica applicata alla ricerca scientifica"}
+  programme: {en: "MSc in Natural Sciences (LM-60)", it: "Laurea magistrale in Scienze della Natura (LM-60)"}
+  level: MSc
+  language: IT
+  ects: 6
+  hours: 64
+  years: 2021/22 –
+  current: true
+- id: phd-r
+  title: "Applied statistics laboratory in R"
+  programme: {en: "PhD programme in Earth and Marine Sciences (DiSTeM), cycles XXXVII–XLI", it: "Dottorato in Scienze della Terra e del Mare (DiSTeM), cicli XXXVII–XLI"}
+  level: PhD
+  language: EN
+  ects: 6
+  hours: 30
+  years: 2021/22 –
   current: true
 - id: gis-lab
   title: {en: "GIS laboratory", it: "Laboratorio GIS"}
   programme: {en: "MSc in Marine Biology (LM-6)", it: "Laurea magistrale in Biologia Marina (LM-6)"}
   level: MSc
   language: IT
-  years: 2025/26
-  current: true
-- id: stat-research
-  title: {en: "Statistics applied to scientific research", it: "Statistica applicata alla ricerca scientifica"}
-  programme: {en: "MSc programme in class LM-60 (Nature sciences)", it: "Laurea magistrale della classe LM-60 (Scienze della natura)"}
-  level: MSc
-  language: IT
-  years: 2025/26
-  current: true
-- id: phd-r
-  title: "Applied statistics laboratory in R"
-  programme: {en: "Earth and Marine Sciences", it: "Scienze della Terra e del Mare"}
+  ects: 3
+  hours: 20
+  years: 2022/23 – 2023/24
+  current: false
+- id: ml-phd
+  title: "Machine learning: basic concepts and applications"
+  programme: {en: "PhD programme in Economics and Statistics (DSEAS)", it: "Dottorato in Scienze Economiche e Statistiche (DSEAS)"}
   level: PhD
   language: EN
-  years: 2025/26
-  current: true
+  ects: 2.5
+  years: 2020/21 – 2021/22
+  current: false
+- id: master-ds
+  title: {en: "Case study 1", it: "Caso studio 1"}
+  programme: {en: "Second-level Master in Data Science and Big Data Analytics (DSEAS)", it: "Master di II livello in Data Science and Big Data Analytics (DSEAS)"}
+  level: Master
+  language: IT
+  years: 2019/20 – 2020/21
+  current: false
