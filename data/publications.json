@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "source": "OpenAlex (ORCID 0000-0003-4305-3981)",
  "items": [
   {
@@ -18,7 +18,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1038/s41598-026-66186-w",
-   "oa_url": null,
+   "oa_url": "https://www.nature.com/articles/s41598-026-66186-w_reference.pdf",
    "citations": 0,
    "topic": "Species Distribution and Climate Change",
    "themes": [
@@ -45,7 +45,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1016/j.ecolind.2026.115126",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.ecolind.2026.115126",
    "citations": 0,
    "topic": "Mercury impact and mitigation studies",
    "themes": [
@@ -75,7 +75,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1016/j.envpol.2026.127681",
-   "oa_url": null,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0269749126000515/pdf",
    "citations": 0,
    "topic": "Turtle Biology and Conservation",
    "themes": [
@@ -99,7 +99,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1007/s10462-026-11536-3",
-   "oa_url": null,
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-026-11536-3.pdf",
    "citations": 3,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -125,7 +125,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1016/j.marpolbul.2026.119242",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.marpolbul.2026.119242",
    "citations": 1,
    "topic": "Microplastics and Plastic Pollution",
    "themes": [
@@ -153,7 +153,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1016/j.marenvres.2026.108016",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.marenvres.2026.108016",
    "citations": 0,
    "topic": "Marine and coastal plant biology",
    "themes": [
@@ -183,7 +183,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1007/s10661-026-15968-w",
-   "oa_url": null,
+   "oa_url": "https://www.researchsquare.com/article/rs-9708735/latest.pdf",
    "citations": 0,
    "topic": "Marine Biology and Ecology Research",
    "themes": [
@@ -204,7 +204,7 @@
     "Agostino Tomasello",
     "Salvatrice Vizzini"
    ],
-   "venue": "Statistics for Innovation (SIS 2025)",
+   "venue": "Italian Statistical Society Series on Advances in Statistics",
    "year": 2025,
    "type": "proceedings",
    "url": "https://doi.org/10.1007/978-3-031-96303-2_73",
@@ -242,7 +242,7 @@
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1111/pai.70191",
-   "oa_url": null,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pai.70191",
    "citations": 1,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -268,7 +268,7 @@
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1016/j.ecss.2025.109164",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.ecss.2025.109164",
    "citations": 3,
    "topic": "Marine and coastal plant biology",
    "themes": [
@@ -294,7 +294,7 @@
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.3897/neobiota.104.160696",
-   "oa_url": null,
+   "oa_url": "https://neobiota.pensoft.net/article/160696/download/pdf/",
    "citations": 7,
    "topic": "Marine Ecology and Invasive Species",
    "themes": [
@@ -316,7 +316,7 @@
     "Mauro Biondo",
     "Stefania La Grutta"
    ],
-   "venue": "Epidemiologia & Prevenzione",
+   "venue": "Epidemiologia & prevenzione/Epidemiologia e prevenzione",
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.19191/ep25.2-3.s1.058",
@@ -352,7 +352,7 @@
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1038/s41597-025-05981-y",
-   "oa_url": null,
+   "oa_url": "https://www.nature.com/articles/s41597-025-05981-y.pdf",
    "citations": 6,
    "topic": "Isotope Analysis in Ecology",
    "themes": [
@@ -407,7 +407,7 @@
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1016/j.apr.2025.102431",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.apr.2025.102431",
    "citations": 6,
    "topic": "Atmospheric chemistry and aerosols",
    "themes": [
@@ -432,7 +432,7 @@
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1016/j.jaip.2025.08.033",
-   "oa_url": null,
+   "oa_url": "https://www.jaci-inpractice.org/article/S2213-2198(25)00850-5/pdf",
    "citations": 14,
    "topic": "Artificial Intelligence in Healthcare and Education",
    "themes": [
@@ -473,8 +473,8 @@
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1016/j.jvolgeores.2025.108325",
-   "oa_url": null,
-   "citations": 11,
+   "oa_url": "https://doi.org/10.1016/j.jvolgeores.2025.108325",
+   "citations": 12,
    "topic": "Geological and Geophysical Studies",
    "themes": [
     "earth"
@@ -502,7 +502,7 @@
    "year": 2024,
    "type": "article",
    "url": "https://doi.org/10.1007/s10651-024-00610-0",
-   "oa_url": null,
+   "oa_url": "https://link.springer.com/content/pdf/10.1007/s10651-024-00610-0.pdf",
    "citations": 6,
    "topic": "Air Quality and Health Impacts",
    "themes": [
@@ -526,8 +526,8 @@
    "year": 2024,
    "type": "article",
    "url": "https://doi.org/10.3389/fmars.2024.1381836",
-   "oa_url": null,
-   "citations": 24,
+   "oa_url": "https://doi.org/10.3389/fmars.2024.1381836",
+   "citations": 23,
    "topic": "Echinoderm biology and ecology",
    "themes": [
     "marine"
@@ -583,7 +583,7 @@
    "year": 2024,
    "type": "article",
    "url": "https://doi.org/10.1002/lol2.10368",
-   "oa_url": null,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lol2.10368",
    "citations": 1,
    "topic": "Marine and coastal plant biology",
    "themes": [
@@ -611,7 +611,7 @@
    "year": 2024,
    "type": "article",
    "url": "https://doi.org/10.1016/j.jenvman.2024.121008",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.jenvman.2024.121008",
    "citations": 1,
    "topic": "Marine and coastal plant biology",
    "themes": [
@@ -642,7 +642,7 @@
    "year": 2024,
    "type": "article",
    "url": "https://doi.org/10.1016/j.marpolbul.2024.117470",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.marpolbul.2024.117470",
    "citations": 3,
    "topic": "Microbial Community Ecology and Physiology",
    "themes": [
@@ -722,7 +722,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3389/fmars.2022.903138",
-   "oa_url": null,
+   "oa_url": "https://www.frontiersin.org/articles/10.3389/fmars.2022.903138/pdf",
    "citations": 18,
    "topic": "Marine and coastal plant biology",
    "themes": [
@@ -747,8 +747,8 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3389/fpubh.2022.871140",
-   "oa_url": null,
-   "citations": 22,
+   "oa_url": "https://www.frontiersin.org/articles/10.3389/fpubh.2022.871140/pdf",
+   "citations": 23,
    "topic": "Health, Environment, Cognitive Aging",
    "themes": [
     "env-health",
@@ -776,8 +776,8 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/ijerph19010512",
-   "oa_url": null,
-   "citations": 27,
+   "oa_url": "https://www.mdpi.com/1660-4601/19/1/512/pdf?version=1641345998",
+   "citations": 28,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "env-health"
@@ -803,8 +803,8 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.1016/j.ijheh.2022.113947",
-   "oa_url": null,
-   "citations": 11,
+   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S143846392200030X",
+   "citations": 10,
    "topic": "Urban Green Space and Health",
    "themes": [
     "env-health"
@@ -830,7 +830,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/children9071001",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/2227-9067/9/7/1001/pdf?version=1656842121",
    "citations": 22,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -856,8 +856,8 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/ijerph19052539",
-   "oa_url": null,
-   "citations": 31,
+   "oa_url": "https://www.mdpi.com/1660-4601/19/5/2539/pdf?version=1645586597",
+   "citations": 30,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "learning",
@@ -884,8 +884,8 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.1002/ppul.25842",
-   "oa_url": null,
-   "citations": 15,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ppul.25842",
+   "citations": 16,
    "topic": "Climate Change and Health Impacts",
    "themes": [
     "env-health"
@@ -939,7 +939,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/jcm11195960",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/2077-0383/11/19/5960/pdf?version=1665471162",
    "citations": 3,
    "topic": "Obstructive Sleep Apnea Research",
    "themes": [
@@ -965,7 +965,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3389/fevo.2022.958467",
-   "oa_url": null,
+   "oa_url": "https://www.frontiersin.org/articles/10.3389/fevo.2022.958467/pdf",
    "citations": 7,
    "topic": "Isotope Analysis in Ecology",
    "themes": [
@@ -998,8 +998,8 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/ijerph19031826",
-   "oa_url": null,
-   "citations": 17,
+   "oa_url": "https://www.mdpi.com/1660-4601/19/3/1826/pdf?version=1644404938",
+   "citations": 16,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "learning",
@@ -1026,7 +1026,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.1111/pai.13620",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1111/pai.13620",
    "citations": 28,
    "topic": "Allergic Rhinitis and Sensitization",
    "themes": [
@@ -1057,13 +1057,40 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3389/fmed.2021.806911",
-   "oa_url": null,
-   "citations": 19,
+   "oa_url": "https://www.frontiersin.org/articles/10.3389/fmed.2021.806911/pdf",
+   "citations": 20,
    "topic": "Allergic Rhinitis and Sensitization",
    "themes": [
     "learning",
     "env-health"
    ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "10.32092/1087",
+   "doi": "10.32092/1087",
+   "title": "Equazioni di riferimento device-specifiche per la predizione dei valori normali dei parametri di oscillometria forzata nei bambini",
+   "authors": [
+    "Salvatore Fasola",
+    "Giovanna Cilluffo",
+    "Velia Malizia",
+    "Enrico Longobardi",
+    "Alessandro Gobbi",
+    "Claudia Calogero",
+    "Grazia Fenu",
+    "Giuliana Ferrante",
+    "Laura Montalbano",
+    "Stefania La Grutta"
+   ],
+   "venue": "Pneumologia Pediatrica",
+   "year": 2022,
+   "type": "article",
+   "url": "https://doi.org/10.32092/1087",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Chronic Obstructive Pulmonary Disease (COPD) Research",
+   "themes": [],
    "selected": false,
    "links": []
   },
@@ -1087,7 +1114,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/ijerph192114551",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/1660-4601/19/21/14551/pdf?version=1667897044",
    "citations": 8,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -1116,7 +1143,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.1016/j.pulmoe.2021.12.008",
-   "oa_url": null,
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S2531043722000113/pdf",
    "citations": 37,
    "topic": "Air Quality and Health Impacts",
    "themes": [
@@ -1143,7 +1170,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.1111/pai.13624",
-   "oa_url": null,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pai.13624",
    "citations": 22,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -1170,7 +1197,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/genes13040599",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/2073-4425/13/4/599/pdf?version=1648453067",
    "citations": 16,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -1198,7 +1225,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3389/frobt.2022.830950",
-   "oa_url": null,
+   "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2022.830950/pdf",
    "citations": 10,
    "topic": "Educational Games and Gamification",
    "themes": [],
@@ -1225,7 +1252,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.3390/ijerph19063586",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/1660-4601/19/6/3586/pdf?version=1647594135",
    "citations": 14,
    "topic": "Air Quality and Health Impacts",
    "themes": [
@@ -1253,7 +1280,7 @@
    "year": 2022,
    "type": "article",
    "url": "https://doi.org/10.5664/jcsm.9922",
-   "oa_url": null,
+   "oa_url": "https://jcsm.aasm.org/doi/pdf/10.5664/jcsm.9922",
    "citations": 45,
    "topic": "Obstructive Sleep Apnea Research",
    "themes": [
@@ -1280,7 +1307,7 @@
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.3390/ijerph182312696",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/1660-4601/18/23/12696/pdf?version=1638435208",
    "citations": 11,
    "topic": "Statistical Methods in Epidemiology",
    "themes": [
@@ -1306,7 +1333,7 @@
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.3390/genes12060933",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/2073-4425/12/6/933/pdf?version=1624346008",
    "citations": 4,
    "topic": "Computational Drug Discovery Methods",
    "themes": [
@@ -1329,12 +1356,12 @@
     "Giovanna Cilluffo",
     "Rosolino M. Camarda"
    ],
-   "venue": "Journal of Parkinson's Disease",
+   "venue": "Journal of Parkinson s Disease",
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.3233/jpd-202488",
-   "oa_url": null,
-   "citations": 0,
+   "oa_url": "https://content.iospress.com:443/download/journal-of-parkinsons-disease/jpd202488?id=journal-of-parkinsons-disease%2Fjpd202488",
+   "citations": 1,
    "topic": "Parkinson's Disease Mechanisms and Treatments",
    "themes": [
     "clinical"
@@ -1358,8 +1385,8 @@
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.3390/genes12101511",
-   "oa_url": null,
-   "citations": 42,
+   "oa_url": "https://www.mdpi.com/2073-4425/12/10/1511/pdf?version=1632738981",
+   "citations": 41,
    "topic": "Pharmacogenetics and Drug Metabolism",
    "themes": [
     "learning",
@@ -1384,7 +1411,7 @@
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.3390/su132111661",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/2071-1050/13/21/11661/pdf?version=1634968774",
    "citations": 9,
    "topic": "Physical Activity and Health",
    "themes": [
@@ -1402,11 +1429,11 @@
     "Giovanna Cilluffo",
     "Stefania La Grutta"
    ],
-   "venue": "ERS Monograph",
+   "venue": "ERS Handbook of Paediatric Respiratory Medicine",
    "year": 2021,
    "type": "chapter",
    "url": "https://doi.org/10.1183/9781849841313.002919",
-   "oa_url": null,
+   "oa_url": "https://hdl.handle.net/20.500.14243/395099",
    "citations": 0,
    "topic": "Smoking Behavior and Cessation",
    "themes": [
@@ -1431,7 +1458,7 @@
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.15586/aei.v49i5.429",
-   "oa_url": null,
+   "oa_url": "https://www.all-imm.com/index.php/aei/article/download/429/610",
    "citations": 5,
    "topic": "Allergic Rhinitis and Sensitization",
    "themes": [
@@ -1464,7 +1491,7 @@
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.3390/molecules26051258",
-   "oa_url": null,
+   "oa_url": "https://www.mdpi.com/1420-3049/26/5/1258/pdf?version=1614326067",
    "citations": 5,
    "topic": "Extracellular vesicles in disease",
    "themes": [
@@ -1494,7 +1521,7 @@
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.1111/pai.13667",
-   "oa_url": null,
+   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8724457/pdf/nihms-1740884.pdf",
    "citations": 23,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -1544,7 +1571,7 @@
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.1016/j.jaci.2020.07.029",
-   "oa_url": null,
+   "oa_url": "https://www.jacionline.org/article/S0091674920311040/pdf",
    "citations": 5,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -1570,7 +1597,7 @@
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.1016/j.rmed.2020.106128",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.rmed.2020.106128",
    "citations": 9,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -1596,7 +1623,7 @@
    "type": "article",
    "url": "https://doi.org/10.2174/1567205017666201109093314",
    "oa_url": null,
-   "citations": 4,
+   "citations": 3,
    "topic": "Dementia and Cognitive Impairment Research",
    "themes": [
     "clinical"
@@ -1621,13 +1648,14 @@
     "Martino Pavone",
     "Alessandra Cristina Niespolo",
     "Giacomo Broggi",
-    "Renato Cutrera"
+    "Renato Cutrera",
+    "on behalf of the IPRS (SIMRI)Task Force on Sleep Disordered Breathing (SDB-TF)"
    ],
    "venue": "PLoS ONE",
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.1371/journal.pone.0228377",
-   "oa_url": null,
+   "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0228377&type=printable",
    "citations": 15,
    "topic": "Obstructive Sleep Apnea Research",
    "themes": [
@@ -1659,8 +1687,8 @@
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.1186/s12874-020-00969-1",
-   "oa_url": null,
-   "citations": 36,
+   "oa_url": "https://link.springer.com/content/pdf/10.1186/s12874-020-00969-1.pdf",
+   "citations": 37,
    "topic": "Nasal Surgery and Airway Studies",
    "themes": [
     "learning"
@@ -1689,7 +1717,7 @@
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.21037/jtd-gard-20-003",
-   "oa_url": null,
+   "oa_url": "https://jtd.amegroups.com/article/viewFile/45734/pdf",
    "citations": 8,
    "topic": "Smoking Behavior and Cessation",
    "themes": [
@@ -1710,12 +1738,12 @@
     "Francesca Cardella",
     "Giovanni Corsello"
    ],
-   "venue": "Italian Journal of Pediatrics",
+   "venue": "The Italian Journal of Pediatrics/Italian journal of pediatrics",
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.1186/s13052-020-00914-4",
-   "oa_url": null,
-   "citations": 18,
+   "oa_url": "https://ijponline.biomedcentral.com/track/pdf/10.1186/s13052-020-00914-4",
+   "citations": 17,
    "topic": "Respiratory viral infections research",
    "themes": [
     "learning",
@@ -1818,14 +1846,40 @@
     "Michele Ghezzi",
     "Stefania La Grutta",
     "Franca Rusconi",
-    "the Italian Pediatric Severe Asthma Network (IPSAN)"
+    "the Italian Pediatric Severe Asthma Network (IPSAN) Program of Italian Paediatric Respiratory Society (IPRS)",
+    "Sergio Amarri",
+    "Simona Barni",
+    "Antonino Francesco Capizzi",
+    "Fabio Cardinale",
+    "Silvia Carraro",
+    "Salvatore Cazzato",
+    "Renato Cutrera",
+    "Sabrina Di Pillo",
+    "Marzia Duse",
+    "Grazia Fenu",
+    "Ahmad Kantar",
+    "Salvatore Leonardi",
+    "Enrico Lombardi",
+    "Gian Luigi Marseglia",
+    "Luana M. Nosetti",
+    "Elio Massimo Novembre",
+    "Maria Francesca Patria",
+    "Giorgio L. Piacentini",
+    "Giovanna Pisi",
+    "G. Ricci",
+    "Oliviero Sacco",
+    "Francesca Santamaria",
+    "Laura Tenero",
+    "Maria Angela Tosca",
+    "Maria Candida Tripodi",
+    "Alessandro Volpini"
    ],
    "venue": "Scientific Reports",
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.1038/s41598-020-62264-9",
-   "oa_url": null,
-   "citations": 53,
+   "oa_url": "https://www.nature.com/articles/s41598-020-62264-9.pdf",
+   "citations": 52,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "learning",
@@ -1835,7 +1889,9 @@
    "links": []
   },
   {
+   "id": "oa-ruolo-dei-nuovi-device-intelligenti-nell-educazione-ed-adere",
    "doi": null,
+   "title": "Ruolo dei nuovi device “intelligenti” nell’educazione ed aderenza del bambino asmatico",
    "authors": [
     "Giuliana Ferrante",
     "Salvatore Fasola",
@@ -1844,20 +1900,16 @@
     "Velia Malizia",
     "Stefania La Grutta"
    ],
-   "venue": "Pneumologia Pediatrica 20(79)",
-   "url": "https://simri.it/_getFile.php?idFile=1625",
-   "oa_url": null,
-   "citations": null,
-   "topic": "",
-   "themes": [
-    "env-health"
-   ],
-   "links": [],
-   "id": "extra-pp-2020-device",
-   "title": "Ruolo dei nuovi device “intelligenti” nell'educazione ed aderenza del bambino asmatico",
+   "venue": "",
    "year": 2020,
    "type": "article",
-   "selected": false
+   "url": "https://simri.it/_getFile.php?idFile=1625",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Mobile Health and mHealth Applications",
+   "themes": [],
+   "selected": false,
+   "links": []
   },
   {
    "id": "10.1016/j.waojou.2019.100096",
@@ -1875,8 +1927,8 @@
    "year": 2020,
    "type": "article",
    "url": "https://doi.org/10.1016/j.waojou.2019.100096",
-   "oa_url": null,
-   "citations": 69,
+   "oa_url": "https://www.worldallergyorganizationjournal.org/article/S1939455119312529/pdf",
+   "citations": 67,
    "topic": "Urban Green Space and Health",
    "themes": [
     "env-health"
@@ -1889,6 +1941,7 @@
    "doi": "10.1186/s13052-019-0658-2",
    "title": "A survey around the Italian pediatric units on current clinical practice for Sleep Disordered Breathing (SDB)",
    "authors": [
+    "the Italian Pediatric Respiratory Diseases Society (SIMRI) Sleep Disordered Breathing Working Group",
     "Luana M. Nosetti",
     "Maria Giovanna Paglietti",
     "L. Brunetti",
@@ -1902,11 +1955,11 @@
     "Giacomo Broggi",
     "Renato Cutrera"
    ],
-   "venue": "Italian Journal of Pediatrics",
+   "venue": "The Italian Journal of Pediatrics/Italian journal of pediatrics",
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1186/s13052-019-0658-2",
-   "oa_url": null,
+   "oa_url": "https://ijponline.biomedcentral.com/counter/pdf/10.1186/s13052-019-0658-2",
    "citations": 4,
    "topic": "Obstructive Sleep Apnea Research",
    "themes": [
@@ -1931,12 +1984,12 @@
     "Giovanni Viegi",
     "Stefania La Grutta"
    ],
-   "venue": "Italian Journal of Pediatrics",
+   "venue": "The Italian Journal of Pediatrics/Italian journal of pediatrics",
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1186/s13052-019-0603-4",
-   "oa_url": null,
-   "citations": 7,
+   "oa_url": "https://ijponline.biomedcentral.com/track/pdf/10.1186/s13052-019-0603-4",
+   "citations": 6,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "env-health"
@@ -1972,6 +2025,32 @@
    "selected": false
   },
   {
+   "id": "oa-children-s-physical-activity-and-air-pollution",
+   "doi": null,
+   "title": "Children's physical activity and air pollution",
+   "authors": [
+    "Diego Giampietro Peroni",
+    "Giulia Nuzzi",
+    "Irene Trambusti",
+    "Maria Di Cicco",
+    "Giuliana Ferrante",
+    "Giovanna Cilluffo",
+    "Stefania La Grutta"
+   ],
+   "venue": "",
+   "year": 2019,
+   "type": "article",
+   "url": "https://hdl.handle.net/20.500.14243/382106",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Air Quality and Health Impacts",
+   "themes": [
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
    "id": "10.1111/all.14008",
    "doi": "10.1111/all.14008",
    "title": "Human airway epithelial extracellular vesicle miRNA signature is altered upon asthma development",
@@ -1993,8 +2072,8 @@
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1111/all.14008",
-   "oa_url": null,
-   "citations": 111,
+   "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/all.14008",
+   "citations": 114,
    "topic": "Extracellular vesicles in disease",
    "themes": [
     "env-health",
@@ -2017,11 +2096,11 @@
     "Giovanna Cilluffo",
     "Paola Torelli"
    ],
-   "venue": "Canadian Journal of Neurological Sciences",
+   "venue": "Canadian Journal of Neurological Sciences / Journal Canadien des Sciences Neurologiques",
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1017/cjn.2019.293",
-   "oa_url": null,
+   "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C843E13771D46677512E55B3E189FEAD/S0317167119002932a.pdf/div-class-title-isolated-subtle-neurological-abnormalities-in-mild-cognitive-impairment-types-div.pdf",
    "citations": 6,
    "topic": "Dementia and Cognitive Impairment Research",
    "themes": [
@@ -2031,7 +2110,9 @@
    "links": []
   },
   {
+   "id": "oa-le-tecnologie-innovative-nell-assistenza-respiratoria",
    "doi": null,
+   "title": "Le tecnologie innovative nell’assistenza respiratoria",
    "authors": [
     "Laura Montalbano",
     "Giovanna Cilluffo",
@@ -2040,20 +2121,18 @@
     "Giuliana Ferrante",
     "Stefania La Grutta"
    ],
-   "venue": "Pneumologia Pediatrica 19(74)",
+   "venue": "",
+   "year": 2019,
+   "type": "article",
    "url": "http://hdl.handle.net/10447/365586",
    "oa_url": null,
-   "citations": null,
-   "topic": "",
+   "citations": 0,
+   "topic": "Asthma and respiratory diseases",
    "themes": [
     "env-health"
    ],
-   "links": [],
-   "id": "extra-pp-2019-tecnologie",
-   "title": "Le tecnologie innovative nell'assistenza respiratoria",
-   "year": 2019,
-   "type": "article",
-   "selected": false
+   "selected": false,
+   "links": []
   },
   {
    "id": "10.2174/1567205016666190726100744",
@@ -2098,11 +2177,11 @@
     "Velia Malizia",
     "Stefania La Grutta"
    ],
-   "venue": "Italian Journal of Pediatrics",
+   "venue": "The Italian Journal of Pediatrics/Italian journal of pediatrics",
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1186/s13052-019-0670-6",
-   "oa_url": null,
+   "oa_url": "https://ijponline.biomedcentral.com/track/pdf/10.1186/s13052-019-0670-6",
    "citations": 0,
    "topic": "Congenital Diaphragmatic Hernia Studies",
    "themes": [
@@ -2126,11 +2205,11 @@
     "Giovanna Cilluffo",
     "Rosolino M. Camarda"
    ],
-   "venue": "Canadian Journal of Neurological Sciences",
+   "venue": "Canadian Journal of Neurological Sciences / Journal Canadien des Sciences Neurologiques",
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1017/cjn.2018.388",
-   "oa_url": null,
+   "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1A7FBE69481ACAC264514CEEE0B0FDD8/S0317167118003888a.pdf/div-class-title-nociceptive-primitive-reflexes-in-neurologically-and-cognitively-healthy-aging-subjects-div.pdf",
    "citations": 12,
    "topic": "Dementia and Cognitive Impairment Research",
    "themes": [
@@ -2158,7 +2237,7 @@
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1055/s-0039-1693732",
-   "oa_url": null,
+   "oa_url": "https://www.thieme-connect.de/products/ejournals/pdf/10.1055/s-0039-1693732.pdf",
    "citations": 10,
    "topic": "Statistical Methods in Epidemiology",
    "themes": [
@@ -2215,7 +2294,7 @@
    "type": "article",
    "url": "https://doi.org/10.1016/j.amjsurg.2019.12.006",
    "oa_url": null,
-   "citations": 22,
+   "citations": 21,
    "topic": "Gastrointestinal Tumor Research and Treatment",
    "themes": [
     "clinical"
@@ -2244,8 +2323,8 @@
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1016/j.rmed.2019.05.008",
-   "oa_url": null,
-   "citations": 33,
+   "oa_url": "https://doi.org/10.1016/j.rmed.2019.05.008",
+   "citations": 34,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "env-health",
@@ -2303,7 +2382,7 @@
    "type": "article",
    "url": "https://doi.org/10.2174/1567205015666180702111110",
    "oa_url": null,
-   "citations": 26,
+   "citations": 25,
    "topic": "Cerebrovascular and genetic disorders",
    "themes": [
     "clinical"
@@ -2334,8 +2413,8 @@
    "year": 2018,
    "type": "article",
    "url": "https://doi.org/10.1186/s12940-018-0430-x",
-   "oa_url": null,
-   "citations": 68,
+   "oa_url": "https://ehjournal.biomedcentral.com/track/pdf/10.1186/s12940-018-0430-x",
+   "citations": 66,
    "topic": "Urban Green Space and Health",
    "themes": [
     "env-health"
@@ -2362,7 +2441,7 @@
    "year": 2018,
    "type": "article",
    "url": "https://doi.org/10.18176/jiaci.0263",
-   "oa_url": null,
+   "oa_url": "http://www.jiaci.org/revistas/vol28issue6_3.pdf",
    "citations": 10,
    "topic": "Allergic Rhinitis and Sensitization",
    "themes": [
@@ -2417,7 +2496,7 @@
    "year": 2018,
    "type": "article",
    "url": "https://doi.org/10.1016/j.rmed.2018.02.019",
-   "oa_url": null,
+   "oa_url": "https://doi.org/10.1016/j.rmed.2018.02.019",
    "citations": 6,
    "topic": "Growth Hormone and Insulin-like Growth Factors",
    "themes": [
@@ -2442,7 +2521,7 @@
    "year": 2018,
    "type": "article",
    "url": "https://doi.org/10.1183/20734735.020018",
-   "oa_url": null,
+   "oa_url": "https://breathe.ersjournals.com/content/breathe/14/3/232.full.pdf",
    "citations": 0,
    "topic": "Academic Writing and Publishing",
    "themes": [],
@@ -2450,29 +2529,27 @@
    "links": []
   },
   {
+   "id": "oa-inquinamento-ambientale-fumo-e-asma-grave",
    "doi": null,
+   "title": "Inquinamento ambientale, fumo e asma grave",
    "authors": [
     "Stefania La Grutta",
     "Giuliana Ferrante",
     "Giovanna Cilluffo",
     "Salvatore Fasola",
     "Laura Montalbano",
-    "Velia Malizia"
+    "Veronica Malizia"
    ],
-   "venue": "Pneumologia Pediatrica 18(72)",
-   "url": "http://hdl.handle.net/10447/341455",
-   "oa_url": null,
-   "citations": null,
-   "topic": "",
-   "themes": [
-    "env-health"
-   ],
-   "links": [],
-   "id": "extra-pp-2018-inquinamento",
-   "title": "Inquinamento ambientale, fumo e asma grave",
+   "venue": "",
    "year": 2018,
    "type": "article",
-   "selected": false
+   "url": "http://hdl.handle.net/10447/341455",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Air Quality and Health Impacts",
+   "themes": [],
+   "selected": false,
+   "links": []
   },
   {
    "id": "10.1159/000481093",
@@ -2518,8 +2595,8 @@
    "year": 2017,
    "type": "article",
    "url": "https://doi.org/10.1016/j.rmed.2017.07.061",
-   "oa_url": null,
-   "citations": 27,
+   "oa_url": "https://doi.org/10.1016/j.rmed.2017.07.061",
+   "citations": 26,
    "topic": "Chronic Obstructive Pulmonary Disease (COPD) Research",
    "themes": [
     "env-health"
@@ -2555,27 +2632,27 @@
    "links": []
   },
   {
+   "id": "oa-score-inference-in-lasso-regression",
    "doi": null,
+   "title": "Score inference in LASSO regression",
    "authors": [
     "Giovanna Cilluffo",
     "Gianluca Sottile",
     "Stefania La Grutta",
     "Vito M. R. Muggeo"
    ],
-   "venue": "Proceedings of the 32nd International Workshop on Statistical Modelling, Groningen",
-   "url": "https://iwsm2017.webhosting.rug.nl/IWSM2017V1.pdf",
+   "venue": "",
+   "year": 2017,
+   "type": "proceedings",
+   "url": "https://hdl.handle.net/20.500.14243/374023",
    "oa_url": null,
-   "citations": null,
-   "topic": "",
+   "citations": 0,
+   "topic": "Statistical Methods and Inference",
    "themes": [
     "learning"
    ],
-   "links": [],
-   "id": "extra-iwsm2017",
-   "title": "Score inference in LASSO regression",
-   "year": 2017,
-   "type": "proceedings",
-   "selected": false
+   "selected": false,
+   "links": []
   },
   {
    "id": "10.1111/pai.12571",
@@ -2598,6 +2675,62 @@
    "url": "https://doi.org/10.1111/pai.12571",
    "oa_url": null,
    "citations": 19,
+   "topic": "Asthma and respiratory diseases",
+   "themes": [
+    "learning",
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-feasibility-of-shotgun-urinary-proteomics-for-investigating-",
+   "doi": null,
+   "title": "Feasibility of shotgun urinary proteomics for investigating prematurely born preschoolers (PBP)",
+   "authors": [
+    "Pierluigi Mauri",
+    "Antonella De Palma",
+    "Rosalia Paola Gagliardo",
+    "Velia Malizia",
+    "Giovanna Cilluffo",
+    "Giuliana Ferrante",
+    "Sabrina D'Arpa",
+    "Stefania La Grutta",
+    "Rossana Rossi"
+   ],
+   "venue": "",
+   "year": 2016,
+   "type": "article",
+   "url": "https://hdl.handle.net/20.500.14243/374016",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Advanced Proteomics Techniques and Applications",
+   "themes": [
+    "clinical"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-latent-class-identification-in-wheezing-preschool-children",
+   "doi": null,
+   "title": "Latent class identification in wheezing preschool children",
+   "authors": [
+    "Salvatore Fasola",
+    "Giovanna Cilluffo",
+    "Velia Malizia",
+    "Giuliana Ferrante",
+    "Laura Montalbano",
+    "Marco Montalbano",
+    "Giovanni Viegi",
+    "Stefania La Grutta"
+   ],
+   "venue": "",
+   "year": 2016,
+   "type": "article",
+   "url": "https://hdl.handle.net/20.500.14243/374015",
+   "oa_url": null,
+   "citations": 0,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "learning",
@@ -2650,7 +2783,7 @@
    "year": 2016,
    "type": "article",
    "url": "https://doi.org/10.1111/pai.12667",
-   "oa_url": null,
+   "oa_url": "http://hdl.handle.net/10447/217927",
    "citations": 6,
    "topic": "Asthma and respiratory diseases",
    "themes": [
@@ -2671,13 +2804,39 @@
    ],
    "venue": "",
    "year": 2016,
-   "type": "chapter",
-   "url": "",
+   "type": "proceedings",
+   "url": "https://hdl.handle.net/20.500.14243/374022",
    "oa_url": null,
    "citations": 0,
    "topic": "Statistical Methods and Inference",
    "themes": [
     "learning"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-asthma-control-severity-and-lung-function-impairment-through",
+   "doi": null,
+   "title": "Asthma control, severity and lung function impairment through network analysis in children",
+   "authors": [
+    "Antonio Abbruzzo",
+    "Giovanna Cilluffo",
+    "Laura Montalbano",
+    "Velia Malizia",
+    "Giuliana Ferrante",
+    "Roberta Antona",
+    "Stefania La Grutta"
+   ],
+   "venue": "",
+   "year": 2015,
+   "type": "article",
+   "url": "https://hdl.handle.net/20.500.14243/374010",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Asthma and respiratory diseases",
+   "themes": [
+    "env-health"
    ],
    "selected": false,
    "links": []
@@ -2731,6 +2890,55 @@
    "year": 2015,
    "type": "article",
    "selected": false
+  },
+  {
+   "id": "oa-lower-probability-of-fev1-improvement-in-asthmatic-children-",
+   "doi": null,
+   "title": "Lower probability of FEV1 improvement in asthmatic children exposed to passive smoke",
+   "authors": [
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "Laura Montalbano",
+    "Velia Malizia",
+    "Giuliana Ferrante",
+    "Roberta Antona",
+    "Stefania La Grutta"
+   ],
+   "venue": "",
+   "year": 2015,
+   "type": "article",
+   "url": "https://hdl.handle.net/20.500.14243/374011",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Asthma and respiratory diseases",
+   "themes": [
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-vas-and-paqlq-association-with-level-of-asthma-control-by-us",
+   "doi": null,
+   "title": "VAS and PAQLQ association with level of asthma control by using C-ACT",
+   "authors": [
+    "Laura Montalbano",
+    "Giovanna Cilluffo",
+    "Velia Malizia Giuliana Ferrante Roberta Antona",
+    "Stefania La Grutta"
+   ],
+   "venue": "",
+   "year": 2015,
+   "type": "article",
+   "url": "https://hdl.handle.net/20.500.14243/374012",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Asthma and respiratory diseases",
+   "themes": [
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
   }
  ]
 }
