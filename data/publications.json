@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "source": "OpenAlex (ORCID 0000-0003-4305-3981)",
  "items": [
   {
@@ -19,7 +19,7 @@
    "type": "article",
    "url": "https://doi.org/10.1038/s41598-026-66186-w",
    "oa_url": "https://www.nature.com/articles/s41598-026-66186-w_reference.pdf",
-   "citations": 0,
+   "citations": 1,
    "topic": "Species Distribution and Climate Change",
    "themes": [
     "learning",
@@ -125,7 +125,7 @@
    "year": 2026,
    "type": "article",
    "url": "https://doi.org/10.1016/j.marpolbul.2026.119242",
-   "oa_url": "https://doi.org/10.1016/j.marpolbul.2026.119242",
+   "oa_url": "https://www.sciencedirect.com/science/article/pii/S0025326X26000299/pdf",
    "citations": 1,
    "topic": "Microplastics and Plastic Pollution",
    "themes": [
@@ -232,10 +232,10 @@
     "Stefania La Grutta",
     "Giovanna Cilluffo",
     "Sehra Birgül Batmaz",
-    "Daniela Linhares",
+    "Daniela Vilas Boas Rosa Linhares",
     "Dirceu Solé",
     "Bernardo Sousa‐Pinto",
-    "João Fonseca",
+    "João Almeida Fonseca",
     "Rafael José Vieira"
    ],
    "venue": "Pediatric Allergy and Immunology",
@@ -264,7 +264,7 @@
     "Vincenzo Pampalone",
     "Salvatrice Vizzini"
    ],
-   "venue": "Estuarine Coastal and Shelf Science",
+   "venue": "Estuarine, Coastal and Shelf Science",
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1016/j.ecss.2025.109164",
@@ -295,7 +295,7 @@
    "type": "article",
    "url": "https://doi.org/10.3897/neobiota.104.160696",
    "oa_url": "https://neobiota.pensoft.net/article/160696/download/pdf/",
-   "citations": 7,
+   "citations": 8,
    "topic": "Marine Ecology and Invasive Species",
    "themes": [
     "marine"
@@ -397,8 +397,8 @@
     "Marcello Liotta",
     "Marcello Bitetto",
     "Luciana Randazzo",
-    "S. Bellomo",
-    "L. Brusca",
+    "Sergio Bellomo",
+    "Lorenzo Brusca",
     "Giovanna Cilluffo",
     "Francesco Parello",
     "Sergio Calabrese"
@@ -428,7 +428,7 @@
     "Sofija Volertas",
     "Giuliana Ferrante"
    ],
-   "venue": "The Journal of Allergy and Clinical Immunology In Practice",
+   "venue": "The Journal of Allergy and Clinical Immunology: In Practice",
    "year": 2025,
    "type": "article",
    "url": "https://doi.org/10.1016/j.jaip.2025.08.033",
@@ -464,7 +464,7 @@
     "Marco Laiolo",
     "Francesco Massimetti",
     "Marco Pistolesi",
-    "E. Privitera",
+    "Eugenio Privitera",
     "Maurizio Ripepe",
     "Marija Voloschina",
     "Giovanna Cilluffo"
@@ -474,7 +474,7 @@
    "type": "article",
    "url": "https://doi.org/10.1016/j.jvolgeores.2025.108325",
    "oa_url": "https://doi.org/10.1016/j.jvolgeores.2025.108325",
-   "citations": 12,
+   "citations": 13,
    "topic": "Geological and Geophysical Studies",
    "themes": [
     "earth"
@@ -503,7 +503,7 @@
    "type": "article",
    "url": "https://doi.org/10.1007/s10651-024-00610-0",
    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10651-024-00610-0.pdf",
-   "citations": 6,
+   "citations": 7,
    "topic": "Air Quality and Health Impacts",
    "themes": [
     "env-health"
@@ -527,7 +527,7 @@
    "type": "article",
    "url": "https://doi.org/10.3389/fmars.2024.1381836",
    "oa_url": "https://doi.org/10.3389/fmars.2024.1381836",
-   "citations": 23,
+   "citations": 26,
    "topic": "Echinoderm biology and ecology",
    "themes": [
     "marine"
@@ -568,7 +568,7 @@
   {
    "id": "10.1002/lol2.10368",
    "doi": "10.1002/lol2.10368",
-   "title": "Combined exposure to CO2 and H2S significantly reduces the performance of the Mediterranean seagrass Posidonia oceanica : Evidence from a volcanic vent",
+   "title": "Combined exposure to CO2 and H2S significantly reduces the performance of the Mediterranean seagrass Posidonia oceanica: Evidence from a volcanic vent",
    "authors": [
     "Geraldina Signa",
     "Valentina Sciutteri",
@@ -723,7 +723,7 @@
    "type": "article",
    "url": "https://doi.org/10.3389/fmars.2022.903138",
    "oa_url": "https://www.frontiersin.org/articles/10.3389/fmars.2022.903138/pdf",
-   "citations": 18,
+   "citations": 19,
    "topic": "Marine and coastal plant biology",
    "themes": [
     "marine"
@@ -831,7 +831,7 @@
    "type": "article",
    "url": "https://doi.org/10.3390/children9071001",
    "oa_url": "https://www.mdpi.com/2227-9067/9/7/1001/pdf?version=1656842121",
-   "citations": 22,
+   "citations": 24,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "env-health"
@@ -878,7 +878,7 @@
     "Giorgio L. Piacentini",
     "Giuliana Ferrante",
     "Diego Giampietro Peroni",
-    "Maria Di Cicco"
+    "Maria Elisa Di Cicco"
    ],
    "venue": "Pediatric Pulmonology",
    "year": 2022,
@@ -966,7 +966,7 @@
    "type": "article",
    "url": "https://doi.org/10.3389/fevo.2022.958467",
    "oa_url": "https://www.frontiersin.org/articles/10.3389/fevo.2022.958467/pdf",
-   "citations": 7,
+   "citations": 8,
    "topic": "Isotope Analysis in Ecology",
    "themes": [
     "marine"
@@ -999,7 +999,7 @@
    "type": "article",
    "url": "https://doi.org/10.3390/ijerph19031826",
    "oa_url": "https://www.mdpi.com/1660-4601/19/3/1826/pdf?version=1644404938",
-   "citations": 16,
+   "citations": 17,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "learning",
@@ -1027,7 +1027,7 @@
    "type": "article",
    "url": "https://doi.org/10.1111/pai.13620",
    "oa_url": "https://doi.org/10.1111/pai.13620",
-   "citations": 28,
+   "citations": 29,
    "topic": "Allergic Rhinitis and Sensitization",
    "themes": [
     "learning",
@@ -1058,7 +1058,7 @@
    "type": "article",
    "url": "https://doi.org/10.3389/fmed.2021.806911",
    "oa_url": "https://www.frontiersin.org/articles/10.3389/fmed.2021.806911/pdf",
-   "citations": 20,
+   "citations": 21,
    "topic": "Allergic Rhinitis and Sensitization",
    "themes": [
     "learning",
@@ -1226,7 +1226,7 @@
    "type": "article",
    "url": "https://doi.org/10.3389/frobt.2022.830950",
    "oa_url": "https://www.frontiersin.org/articles/10.3389/frobt.2022.830950/pdf",
-   "citations": 10,
+   "citations": 11,
    "topic": "Educational Games and Gamification",
    "themes": [],
    "selected": false,
@@ -1237,7 +1237,7 @@
    "doi": "10.3390/ijerph19063586",
    "title": "The Effect of Outdoor Aeroallergens on Asthma Hospitalizations in Children in North-Western Tuscany, Italy",
    "authors": [
-    "Maria Di Cicco",
+    "Maria Elisa Di Cicco",
     "Ester Del Tufo",
     "Salvatore Fasola",
     "Serena Gracci",
@@ -1356,7 +1356,7 @@
     "Giovanna Cilluffo",
     "Rosolino M. Camarda"
    ],
-   "venue": "Journal of Parkinson s Disease",
+   "venue": "Journal of Parkinson's Disease",
    "year": 2021,
    "type": "article",
    "url": "https://doi.org/10.3233/jpd-202488",
@@ -1433,7 +1433,7 @@
    "year": 2021,
    "type": "chapter",
    "url": "https://doi.org/10.1183/9781849841313.002919",
-   "oa_url": "https://hdl.handle.net/20.500.14243/395099",
+   "oa_url": "https://iris.cnr.it/handle/20.500.14243/395099",
    "citations": 0,
    "topic": "Smoking Behavior and Cessation",
    "themes": [
@@ -2032,7 +2032,7 @@
     "Diego Giampietro Peroni",
     "Giulia Nuzzi",
     "Irene Trambusti",
-    "Maria Di Cicco",
+    "Maria Elisa Di Cicco",
     "Giuliana Ferrante",
     "Giovanna Cilluffo",
     "Stefania La Grutta"
@@ -2040,7 +2040,7 @@
    "venue": "",
    "year": 2019,
    "type": "article",
-   "url": "https://hdl.handle.net/20.500.14243/382106",
+   "url": "https://iris.cnr.it/handle/20.500.14243/382106",
    "oa_url": null,
    "citations": 0,
    "topic": "Air Quality and Health Impacts",
@@ -2073,7 +2073,7 @@
    "type": "article",
    "url": "https://doi.org/10.1111/all.14008",
    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/all.14008",
-   "citations": 114,
+   "citations": 115,
    "topic": "Extracellular vesicles in disease",
    "themes": [
     "env-health",
@@ -2230,7 +2230,7 @@
     "Ilaria Baiardini",
     "Luciana Indinnimeo",
     "Giovanni Viegi",
-    "João Fonseca",
+    "João Almeida Fonseca",
     "Stefania La Grutta"
    ],
    "venue": "Methods of Information in Medicine",
@@ -2644,7 +2644,7 @@
    "venue": "",
    "year": 2017,
    "type": "proceedings",
-   "url": "https://hdl.handle.net/20.500.14243/374023",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374023",
    "oa_url": null,
    "citations": 0,
    "topic": "Statistical Methods and Inference",
@@ -2701,7 +2701,7 @@
    "venue": "",
    "year": 2016,
    "type": "article",
-   "url": "https://hdl.handle.net/20.500.14243/374016",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374016",
    "oa_url": null,
    "citations": 0,
    "topic": "Advanced Proteomics Techniques and Applications",
@@ -2728,7 +2728,7 @@
    "venue": "",
    "year": 2016,
    "type": "article",
-   "url": "https://hdl.handle.net/20.500.14243/374015",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374015",
    "oa_url": null,
    "citations": 0,
    "topic": "Asthma and respiratory diseases",
@@ -2805,7 +2805,7 @@
    "venue": "",
    "year": 2016,
    "type": "proceedings",
-   "url": "https://hdl.handle.net/20.500.14243/374022",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374022",
    "oa_url": null,
    "citations": 0,
    "topic": "Statistical Methods and Inference",
@@ -2831,7 +2831,7 @@
    "venue": "",
    "year": 2015,
    "type": "article",
-   "url": "https://hdl.handle.net/20.500.14243/374010",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374010",
    "oa_url": null,
    "citations": 0,
    "topic": "Asthma and respiratory diseases",
@@ -2907,7 +2907,7 @@
    "venue": "",
    "year": 2015,
    "type": "article",
-   "url": "https://hdl.handle.net/20.500.14243/374011",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374011",
    "oa_url": null,
    "citations": 0,
    "topic": "Asthma and respiratory diseases",
@@ -2930,7 +2930,7 @@
    "venue": "",
    "year": 2015,
    "type": "article",
-   "url": "https://hdl.handle.net/20.500.14243/374012",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374012",
    "oa_url": null,
    "citations": 0,
    "topic": "Asthma and respiratory diseases",
