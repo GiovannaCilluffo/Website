@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "source": "OpenAlex (ORCID 0000-0003-4305-3981)",
  "items": [
   {
@@ -100,7 +100,7 @@
    "type": "article",
    "url": "https://doi.org/10.1007/s10462-026-11536-3",
    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10462-026-11536-3.pdf",
-   "citations": 3,
+   "citations": 4,
    "topic": "Asthma and respiratory diseases",
    "themes": [
     "learning",
@@ -456,7 +456,7 @@
     "Giancarlo Tamburello",
     "Angelo Vitale",
     "Flavio Cannavò",
-    "M. Coltelli",
+    "Mauro Coltelli",
     "Diego Coppola",
     "Lorenzo Innocenti",
     "Laura Insinga",
@@ -1448,7 +1448,7 @@
    "title": "Rhinomanometry: point of care test (POCT) for allergic rhinitis in children?",
    "authors": [
     "Velia Malizia",
-    "G. Ferrante",
+    "Giuliana Ferrante",
     "Giovanna Cilluffo",
     "Salvatore Fasola",
     "Laura Montalbano",
@@ -2260,7 +2260,7 @@
     "Velia Malizia",
     "Fabio Lauria"
    ],
-   "venue": "Nutrition Metabolism and Cardiovascular Diseases",
+   "venue": "Nutrition, Metabolism and Cardiovascular Diseases",
    "year": 2019,
    "type": "article",
    "url": "https://doi.org/10.1016/j.numecd.2019.05.025",
@@ -2360,6 +2360,35 @@
      "url": "https://CRAN.R-project.org/package=islasso"
     }
    ]
+  },
+  {
+   "id": "oa-assessing-level-of-satisfaction-in-sleep-disordered-breathin",
+   "doi": null,
+   "title": "Assessing Level of Satisfaction in Sleep Disordered Breathing Management in Italian Children",
+   "authors": [
+    "LM Nosetti",
+    "MG Paglietti",
+    "L M Brunetti",
+    "Masini L",
+    "Renato Cutrera",
+    "G Broggi",
+    "Giovanna Cilluffo",
+    "S La Grutta",
+    "AC Niespolo",
+    "MA Agosti"
+   ],
+   "venue": "",
+   "year": 2018,
+   "type": "article",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374021",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Obstructive Sleep Apnea Research",
+   "themes": [
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
   },
   {
    "id": "10.2174/1567205015666180702111110",
@@ -2508,6 +2537,32 @@
    "links": []
   },
   {
+   "id": "oa-environmental-factors-on-respiratory-symptoms-a-cross-sectio",
+   "doi": null,
+   "title": "Environmental factors on respiratory symptoms: a cross-sectional study in outpatient children.",
+   "authors": [
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "Malizia V",
+    "Montalbano L",
+    "G Drago Ferrante",
+    "Viegi G",
+    "La Grutta S"
+   ],
+   "venue": "",
+   "year": 2018,
+   "type": "proceedings",
+   "url": "https://iris.cnr.it/handle/20.500.14243/343236",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Air Quality and Health Impacts",
+   "themes": [
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
    "id": "10.1183/20734735.020018",
    "doi": "10.1183/20734735.020018",
    "title": "From research question to dissemination: how to design, analyse and present study results",
@@ -2548,6 +2603,62 @@
    "citations": 0,
    "topic": "Air Quality and Health Impacts",
    "themes": [],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-assessment-of-forced-oscillation-technique-in-asthmatic-chil",
+   "doi": null,
+   "title": "Assessment Of Forced Oscillation Technique In Asthmatic Children Using Quantile Regression Coefficients Modeling",
+   "authors": [
+    "Viegi G",
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "G Drago Ferrante",
+    "Malizia V",
+    "Montalbano L",
+    "Muggeo V",
+    "La Grutta S"
+   ],
+   "venue": "",
+   "year": 2017,
+   "type": "article",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374017",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Asthma and respiratory diseases",
+   "themes": [
+    "learning",
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-asthma-comorbidities-in-children-burden-and-risk-factors",
+   "doi": null,
+   "title": "Asthma Comorbidities In Children: Burden And Risk Factors",
+   "authors": [
+    "Viegi G",
+    "G Drago Ferrante",
+    "Giovanna Cilluffo",
+    "Salvatore Fasola",
+    "Alga P",
+    "Malizia V",
+    "Montalbano L",
+    "G. Passalacqua",
+    "La Grutta S"
+   ],
+   "venue": "",
+   "year": 2017,
+   "type": "article",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374018",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Asthma and respiratory diseases",
+   "themes": [
+    "env-health"
+   ],
    "selected": false,
    "links": []
   },
@@ -2650,6 +2761,33 @@
    "topic": "Statistical Methods and Inference",
    "themes": [
     "learning"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-applicability-of-the-global-lung-function-initiative-gli-201",
+   "doi": null,
+   "title": "Applicability Of The Global Lung Function Initiative (gli) 2012 Reference Equations In Sicilian Children",
+   "authors": [
+    "Viegi G",
+    "Salvatore Fasola",
+    "Giovanna Cilluffo",
+    "Montalbano L",
+    "Malizia V",
+    "G Drago Ferrante",
+    "Cibella F",
+    "La Grutta S"
+   ],
+   "venue": "",
+   "year": 2016,
+   "type": "article",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374014",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Chronic Obstructive Pulmonary Disease (COPD) Research",
+   "themes": [
+    "env-health"
    ],
    "selected": false,
    "links": []
@@ -2908,6 +3046,31 @@
    "year": 2015,
    "type": "article",
    "url": "https://iris.cnr.it/handle/20.500.14243/374011",
+   "oa_url": null,
+   "citations": 0,
+   "topic": "Asthma and respiratory diseases",
+   "themes": [
+    "env-health"
+   ],
+   "selected": false,
+   "links": []
+  },
+  {
+   "id": "oa-the-composite-assessment-of-burden-of-asthma-in-a-sample-of-",
+   "doi": null,
+   "title": "The composite assessment of burden of asthma in a sample of outpatients children",
+   "authors": [
+    "Montalbano L",
+    "Giovanna Cilluffo",
+    "Malizia V",
+    "Antona R",
+    "G Drago Ferrante",
+    "La Grutta S"
+   ],
+   "venue": "",
+   "year": 2015,
+   "type": "article",
+   "url": "https://iris.cnr.it/handle/20.500.14243/374013",
    "oa_url": null,
    "citations": 0,
    "topic": "Asthma and respiratory diseases",
